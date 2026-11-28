@@ -1,5 +1,77 @@
 [
   {
+    "verein": "VfB Stuttgart",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "VfB Stuttgart und Eintracht Frankfurt liefern hochklassiges Match – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt im Südwest-Derby der Bundesliga aber nicht.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
+    "erfasst_am": "2026-11-28T21:36:00+01:00"
+  },
+  {
+    "verein": "Eintracht Frankfurt",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "VfB Stuttgart und Eintracht Frankfurt liefern hochklassiges Match – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt im Südwest-Derby der Bundesliga aber nicht.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
+    "erfasst_am": "2026-11-28T21:36:00+01:00"
+  },
+  {
+    "verein": "Hamburger SV",
+    "spieler": "",
+    "kategorie": "sperre",
+    "status": "Platzverweis",
+    "beschreibung": "Joshua Kimmich expresses remorse over ‘completely inexcusable’ red card against Hamburg – Bayern Munich captain Joshua Kimmich has expressed deep regret over his dismissal against Hamburger SV, admitting that he cannot explain his actions.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/kimmich-red-card-apology/",
+    "erfasst_am": "2026-11-28T20:10:27+00:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "sperre",
+    "status": "Platzverweis",
+    "beschreibung": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" – Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
+    "erfasst_am": "2026-11-28T18:59:49+01:00"
+  },
+  {
+    "verein": "1. FSV Mainz 05",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Mainz gewinnt Krisenduell gegen Union – Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
+    "erfasst_am": "2026-11-28T18:16:45+01:00"
+  },
+  {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Mainz gewinnt Krisenduell gegen Union – Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
+    "erfasst_am": "2026-11-28T18:16:45+01:00"
+  },
+  {
+    "verein": "1. FC Köln",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Entfesselte Kölner feiern Tor-Party gegen Elversberg – Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
+    "erfasst_am": "2026-11-28T18:06:28+01:00"
+  },
+  {
+    "verein": "SV 07 Elversberg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Entfesselte Kölner feiern Tor-Party gegen Elversberg – Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
+    "erfasst_am": "2026-11-28T18:06:28+01:00"
+  },
+  {
     "verein": "SV Werder Bremen",
     "spieler": "",
     "kategorie": "ergebnis",
@@ -16,24 +88,6 @@
     "beschreibung": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen – Werder Bremen und Borussia Mönchengladbach liefern sich in der Fußball-Bundesliga ein rasantes und hoch emotionales Spiel, in dem die Fohlen eine Zwei-Tore-Führung verspielen.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
     "erfasst_am": "2026-11-27T23:37:07+01:00"
-  },
-  {
-    "verein": "TSG Hoffenheim",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "gesperrt",
-    "beschreibung": "Hoffenheim lodge appeal against Ozan Kabak’s four-match Bundesliga ban – Hoffenheim have appealed defender Ozan Kabak's four-match suspension.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/hoffenheim-kabak-ban-appeal/",
-    "erfasst_am": "2026-11-27T19:28:41+00:00"
-  },
-  {
-    "verein": "",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "verletzt",
-    "beschreibung": "Nächster Rückschlag: Bayerns Musiala erneut verletzt – Jamal Musiala hat einen weiteren Rückschlag kassiert. Der deutsche Nationalspieler hat sich einen Muskelfaserriss zugezogen und wird dem FC Bayern München somit im Auswärtsspiel beim Hamburger SV am Samstag fehlen.",
-    "quelle": "https://www.sportschau.de/regional/br/br-naechster-rueckschlag-fuer-die-bayern-musiala-faellt-verletzt-aus-102.html",
-    "erfasst_am": "2026-11-27T16:10:44+01:00"
   },
   {
     "verein": "SV 07 Elversberg",
