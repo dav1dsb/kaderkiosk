@@ -1,11 +1,29 @@
 [
   {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "pressekonferenz",
+    "status": "Trainer-News",
+    "beschreibung": "Official | Union Berlin part company with head coach Mauro Lustrinelli, managing director Horst Heldt to depart as well – Union Berlin have dismissed head coach Mauro Lustrinelli after just eleven Bundesliga matches, with the club sitting 17th following a disastrous start to the season.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/mauro-lustrinelli-union-berlin-heldt-sack/",
+    "erfasst_am": "2026-11-28T22:07:55+00:00"
+  },
+  {
+    "verein": "SC Paderborn 07",
+    "spieler": "",
+    "kategorie": "pressekonferenz",
+    "status": "Trainer-News",
+    "beschreibung": "Paderborn head coach not ready to look ahead to wounded Bayern Munich after 8-1 rout of Schalke – SC Paderborn head into Friday's clash with Bayern Munich following a record-breaking 8-1 victory over Schalke.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/paderborn-schalke-bayern-munich-rout/",
+    "erfasst_am": "2026-11-28T21:20:03+00:00"
+  },
+  {
     "verein": "Hamburger SV",
     "spieler": "",
     "kategorie": "sperre",
     "status": "Platzverweis",
     "beschreibung": "Joshua Kimmich expresses remorse over ‘completely inexcusable’ red card against Hamburg – Bayern Munich captain Joshua Kimmich has expressed deep regret over his dismissal against Hamburger SV, admitting that he cannot explain his actions.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/kimmich-red-card-apology/",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/kimmich-red-card-apology-bayern-munich/",
     "erfasst_am": "2026-11-28T20:10:27+00:00"
   }
 ]
