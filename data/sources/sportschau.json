@@ -1,5 +1,50 @@
 [
   {
+    "verein": "TSG Hoffenheim",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+    "erfasst_am": "2026-11-29T19:28:36+01:00"
+  },
+  {
+    "verein": "FC Augsburg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+    "erfasst_am": "2026-11-29T19:28:36+01:00"
+  },
+  {
+    "verein": "SC Freiburg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Leipzigs Baumgartner schießt Freiburg von der Spitze – Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
+    "erfasst_am": "2026-11-29T17:53:46+01:00"
+  },
+  {
+    "verein": "RB Leipzig",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Leipzigs Baumgartner schießt Freiburg von der Spitze – Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
+    "erfasst_am": "2026-11-29T17:53:46+01:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "fällt aus",
+    "beschreibung": "Kein Ende der Verletzungen beim FC Bayern: Auch Laimer fällt aus – Die Verletztenliste beim FC Bayern ist ohnehin schon prominent. Nach dem Gastspiel in Hamburg kommt der nächste Nationalspieler dazu: Konrad Laimer.",
+    "quelle": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
+    "erfasst_am": "2026-11-29T15:59:17+01:00"
+  },
+  {
     "verein": "1. FC Union Berlin",
     "spieler": "",
     "kategorie": "pressekonferenz",
@@ -25,6 +70,15 @@
     "beschreibung": "Stuttgart und Frankfurt lassen die Muskeln spielen – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
     "erfasst_am": "2026-11-28T22:38:11+01:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "sperre",
+    "status": "Platzverweis",
+    "beschreibung": "Konflikte, sieglos, Kimmich-Rot: Familienkrise beim FC Bayern – Der Platzverweis von Joshua Kimmich beim Remis in Hamburg wirkt wie die logische Fortschreibung der aktuellen Situation beim FC Bayern. Die Münchner stecken nicht nur sportlich tief in der Krise. Obwohl vor einem Monat noch pure Harmonie herrschte.",
+    "quelle": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
+    "erfasst_am": "2026-11-28T19:30:58+01:00"
   },
   {
     "verein": "",

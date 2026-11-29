@@ -1,5 +1,68 @@
 [
   {
+    "verein": "TSG Hoffenheim",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+    "erfasst_am": "2026-11-29T19:28:36+01:00"
+  },
+  {
+    "verein": "FC Augsburg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+    "erfasst_am": "2026-11-29T19:28:36+01:00"
+  },
+  {
+    "verein": "SC Freiburg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Leipzigs Baumgartner schießt Freiburg von der Spitze – Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
+    "erfasst_am": "2026-11-29T17:53:46+01:00"
+  },
+  {
+    "verein": "RB Leipzig",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Leipzigs Baumgartner schießt Freiburg von der Spitze – Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
+    "erfasst_am": "2026-11-29T17:53:46+01:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "fällt aus",
+    "beschreibung": "Kein Ende der Verletzungen beim FC Bayern: Auch Laimer fällt aus – Die Verletztenliste beim FC Bayern ist ohnehin schon prominent. Nach dem Gastspiel in Hamburg kommt der nächste Nationalspieler dazu: Konrad Laimer.",
+    "quelle": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
+    "erfasst_am": "2026-11-29T15:59:17+01:00"
+  },
+  {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "pressekonferenz",
+    "status": "Trainer-News",
+    "beschreibung": "Jess Thorup set to take over as Union Berlin head coach – Former Augsburg coach Jess Thorup is reportedly set to take charge of Union Berlin following Mauro Lustrinelli's dismissal.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/jess-thorup-union-berlin-link/",
+    "erfasst_am": "2026-11-29T13:55:25+00:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "fällt aus",
+    "beschreibung": "Konrad Laimer expected to be out for three months – Bayern Munich’s injury woes continue as Konrad Laimer becomes the latest player sidelined with an injury. The club confirmed that Laimer had suffered a tendon dislocation injury to his right…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/laimer-injury-bayern-munich/",
+    "erfasst_am": "2026-11-29T13:04:14+00:00"
+  },
+  {
     "verein": "1. FC Union Berlin",
     "spieler": "",
     "kategorie": "pressekonferenz",
@@ -16,15 +79,6 @@
     "beschreibung": "Bayer Leverkusen predicted XI vs. Borussia Dortmund: Patrik Schick eyes 100 Bundesliga goals – Carles Martínez is expected to make three changes to the Bayer Leverkusen side that beat Dinamo Zagreb in the UEFA Europa League on Thursday night. Loïc Badé could drop to…",
     "quelle": "https://www.getfootballnewsgermany.com/2026/bayer-leverkusen-predicted-xi-vs-borussia-dortmund-patrik-schick-eyes-100-bundesliga-goals/",
     "erfasst_am": "2026-11-29T08:37:22+00:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "pressekonferenz",
-    "status": "Trainer-News",
-    "beschreibung": "Official | Union Berlin part company with head coach Mauro Lustrinelli, managing director Horst Heldt to depart as well – Union Berlin have dismissed head coach Mauro Lustrinelli after just eleven Bundesliga matches, with the club sitting 17th following a disastrous start to the season.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/mauro-lustrinelli-union-berlin-heldt-sack/",
-    "erfasst_am": "2026-11-28T22:07:55+00:00"
   },
   {
     "verein": "VfB Stuttgart",
@@ -45,22 +99,13 @@
     "erfasst_am": "2026-11-28T22:38:11+01:00"
   },
   {
-    "verein": "SC Paderborn 07",
-    "spieler": "",
-    "kategorie": "pressekonferenz",
-    "status": "Trainer-News",
-    "beschreibung": "Paderborn head coach not ready to look ahead to wounded Bayern Munich after 8-1 rout of Schalke – SC Paderborn head into Friday's clash with Bayern Munich following a record-breaking 8-1 victory over Schalke.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/paderborn-schalke-bayern-munich-rout/",
-    "erfasst_am": "2026-11-28T21:20:03+00:00"
-  },
-  {
-    "verein": "Hamburger SV",
+    "verein": "FC Bayern München",
     "spieler": "",
     "kategorie": "sperre",
     "status": "Platzverweis",
-    "beschreibung": "Joshua Kimmich expresses remorse over ‘completely inexcusable’ red card against Hamburg – Bayern Munich captain Joshua Kimmich has expressed deep regret over his dismissal against Hamburger SV, admitting that he cannot explain his actions.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/kimmich-red-card-apology-bayern-munich/",
-    "erfasst_am": "2026-11-28T20:10:27+00:00"
+    "beschreibung": "Konflikte, sieglos, Kimmich-Rot: Familienkrise beim FC Bayern – Der Platzverweis von Joshua Kimmich beim Remis in Hamburg wirkt wie die logische Fortschreibung der aktuellen Situation beim FC Bayern. Die Münchner stecken nicht nur sportlich tief in der Krise. Obwohl vor einem Monat noch pure Harmonie herrschte.",
+    "quelle": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
+    "erfasst_am": "2026-11-28T19:30:58+01:00"
   },
   {
     "verein": "",
