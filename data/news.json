@@ -1,5 +1,32 @@
 [
   {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "Vincent Kompany provides injury updates on Luis Diaz and Michael Olise – Vincent Kompany has provided updates on Luis Díaz and Michael Olise ahead of Bayern Munich’s DFB-Pokal clash with Hertha Berlin, with Díaz further along in his recovery and Olise still awaiting a final fitness decision.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-diaz-olise-injury-updates/",
+    "erfasst_am": "2026-11-30T11:59:19+00:00"
+  },
+  {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "pressekonferenz",
+    "status": "Trainerwechsel",
+    "beschreibung": "Jess Thorup wird neuer Trainer von Union Berlin – Nach der Trennung von Mauro Lustrinelli hat der 1. FC Union einen neuen Trainer gefunden: Der Däne Jess Thorup übernimmt das Amt und soll die Köpenicker zum Klassenerhalt in der Fußball-Bundesliga führen.",
+    "quelle": "https://www.sportschau.de/regional/rbb/rbb-jess-thorup-wird-neuer-trainer-von-union-berlin-102.html",
+    "erfasst_am": "2026-11-30T11:50:38+01:00"
+  },
+  {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "pressekonferenz",
+    "status": "Trainerwechsel",
+    "beschreibung": "Official | Jess Thorup appointed new Union Berlin head coach – Former FC Augsburg head coach Jess Thorup has officially taken charge of relegation-threatened Union Berlin.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/jess-thorup-union-berlin-official/",
+    "erfasst_am": "2026-11-30T10:35:22+00:00"
+  },
+  {
     "verein": "SV Werder Bremen",
     "spieler": "",
     "kategorie": "ergebnis",
@@ -115,15 +142,6 @@
     "beschreibung": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" – Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
     "erfasst_am": "2026-11-30T00:00:14+01:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "Platzverweis",
-    "beschreibung": "Bayern Munich rally around Joshua Kimmich amid mounting adversity – Vincent Kompany and Uli Hoeneß have both declined to publicly criticize Joshua Kimmich following the Bayern Munich captain's sending-off against Hamburg.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/joshua-kimmich-bayern-munich-support/",
-    "erfasst_am": "2026-11-29T19:31:21+00:00"
   },
   {
     "verein": "FC Bayern München",
