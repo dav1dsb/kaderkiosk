@@ -94,7 +94,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+    "beschreibung": "1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – Die TSG 1899 Hoffenheim vergibt in den ersten Minuten gegen den FC Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Krösus der Fußball-Bundesliga.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
     "erfasst_am": "2026-11-30T00:00:18+01:00"
   },
@@ -103,7 +103,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+    "beschreibung": "1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – Die TSG 1899 Hoffenheim vergibt in den ersten Minuten gegen den FC Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Krösus der Fußball-Bundesliga.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
     "erfasst_am": "2026-11-30T00:00:18+01:00"
   },
@@ -122,7 +122,7 @@
     "kategorie": "sperre",
     "status": "Platzverweis",
     "beschreibung": "Bayern Munich rally around Joshua Kimmich amid mounting adversity – Vincent Kompany and Uli Hoeneß have both declined to publicly criticize Joshua Kimmich following the Bayern Munich captain's sending-off against Hamburg.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/joshua-kimmich-bayern-support/",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/joshua-kimmich-bayern-munich-support/",
     "erfasst_am": "2026-11-29T19:31:21+00:00"
   },
   {
@@ -133,24 +133,6 @@
     "beschreibung": "Kein Ende der Verletzungen beim FC Bayern: Auch Laimer fällt aus – Die Verletztenliste beim FC Bayern ist ohnehin schon prominent. Nach dem Gastspiel in Hamburg kommt der nächste Nationalspieler dazu: Konrad Laimer.",
     "quelle": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
     "erfasst_am": "2026-11-29T15:59:17+01:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "pressekonferenz",
-    "status": "Trainer-News",
-    "beschreibung": "Jess Thorup set to take over as Union Berlin head coach – Former Augsburg coach Jess Thorup is reportedly set to take charge of Union Berlin following Mauro Lustrinelli's dismissal.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/jess-thorup-union-berlin-link/",
-    "erfasst_am": "2026-11-29T13:55:25+00:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "fällt aus",
-    "beschreibung": "Konrad Laimer expected to be out for three months – Bayern Munich’s injury woes continue as Konrad Laimer becomes the latest player sidelined with an injury. The club confirmed that Laimer had suffered a tendon dislocation injury to his right…",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/laimer-injury-bayern-munich/",
-    "erfasst_am": "2026-11-29T13:04:14+00:00"
   },
   {
     "verein": "1. FC Union Berlin",
