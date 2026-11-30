@@ -1,21 +1,39 @@
 [
   {
-    "verein": "TSG Hoffenheim",
+    "verein": "SV Werder Bremen",
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
-    "erfasst_am": "2026-11-29T19:28:36+01:00"
+    "beschreibung": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen – Werder Bremen und Borussia Mönchengladbach liefern sich in der Fußball-Bundesliga ein rasantes und hoch emotionales Spiel, in dem die Fohlen eine Zwei-Tore-Führung verspielen.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
+    "erfasst_am": "2026-11-30T00:00:44+01:00"
   },
   {
-    "verein": "FC Augsburg",
+    "verein": "Borussia Mönchengladbach",
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
-    "erfasst_am": "2026-11-29T19:28:36+01:00"
+    "beschreibung": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen – Werder Bremen und Borussia Mönchengladbach liefern sich in der Fußball-Bundesliga ein rasantes und hoch emotionales Spiel, in dem die Fohlen eine Zwei-Tore-Führung verspielen.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
+    "erfasst_am": "2026-11-30T00:00:44+01:00"
+  },
+  {
+    "verein": "1. FSV Mainz 05",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Mainz gewinnt Krisenduell gegen Union – Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
+    "erfasst_am": "2026-11-30T00:00:39+01:00"
+  },
+  {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Mainz gewinnt Krisenduell gegen Union – Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
+    "erfasst_am": "2026-11-30T00:00:39+01:00"
   },
   {
     "verein": "SC Freiburg",
@@ -24,7 +42,7 @@
     "status": "Spielbericht",
     "beschreibung": "Leipzigs Baumgartner schießt Freiburg von der Spitze – Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
-    "erfasst_am": "2026-11-29T17:53:46+01:00"
+    "erfasst_am": "2026-11-30T00:00:37+01:00"
   },
   {
     "verein": "RB Leipzig",
@@ -33,7 +51,79 @@
     "status": "Spielbericht",
     "beschreibung": "Leipzigs Baumgartner schießt Freiburg von der Spitze – Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
-    "erfasst_am": "2026-11-29T17:53:46+01:00"
+    "erfasst_am": "2026-11-30T00:00:37+01:00"
+  },
+  {
+    "verein": "1. FC Köln",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Entfesselte Kölner feiern Tor-Party gegen Elversberg – Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
+    "erfasst_am": "2026-11-30T00:00:28+01:00"
+  },
+  {
+    "verein": "SV 07 Elversberg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Entfesselte Kölner feiern Tor-Party gegen Elversberg – Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
+    "erfasst_am": "2026-11-30T00:00:28+01:00"
+  },
+  {
+    "verein": "VfB Stuttgart",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Stuttgart und Frankfurt lassen die Muskeln spielen – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
+    "erfasst_am": "2026-11-30T00:00:24+01:00"
+  },
+  {
+    "verein": "Eintracht Frankfurt",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Stuttgart und Frankfurt lassen die Muskeln spielen – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
+    "erfasst_am": "2026-11-30T00:00:24+01:00"
+  },
+  {
+    "verein": "TSG Hoffenheim",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+    "erfasst_am": "2026-11-30T00:00:18+01:00"
+  },
+  {
+    "verein": "FC Augsburg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – 1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+    "erfasst_am": "2026-11-30T00:00:18+01:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "sperre",
+    "status": "Platzverweis",
+    "beschreibung": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" – Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
+    "erfasst_am": "2026-11-30T00:00:14+01:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "sperre",
+    "status": "Platzverweis",
+    "beschreibung": "Bayern Munich rally around Joshua Kimmich amid mounting adversity – Vincent Kompany and Uli Hoeneß have both declined to publicly criticize Joshua Kimmich following the Bayern Munich captain's sending-off against Hamburg.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/joshua-kimmich-bayern-support/",
+    "erfasst_am": "2026-11-29T19:31:21+00:00"
   },
   {
     "verein": "FC Bayern München",
@@ -72,33 +162,6 @@
     "erfasst_am": "2026-11-29T09:45:47+01:00"
   },
   {
-    "verein": "Bayer 04 Leverkusen",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bayer Leverkusen predicted XI vs. Borussia Dortmund: Patrik Schick eyes 100 Bundesliga goals – Carles Martínez is expected to make three changes to the Bayer Leverkusen side that beat Dinamo Zagreb in the UEFA Europa League on Thursday night. Loïc Badé could drop to…",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/bayer-leverkusen-predicted-xi-vs-borussia-dortmund-patrik-schick-eyes-100-bundesliga-goals/",
-    "erfasst_am": "2026-11-29T08:37:22+00:00"
-  },
-  {
-    "verein": "VfB Stuttgart",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Stuttgart und Frankfurt lassen die Muskeln spielen – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
-    "erfasst_am": "2026-11-28T22:38:11+01:00"
-  },
-  {
-    "verein": "Eintracht Frankfurt",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Stuttgart und Frankfurt lassen die Muskeln spielen – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
-    "erfasst_am": "2026-11-28T22:38:11+01:00"
-  },
-  {
     "verein": "FC Bayern München",
     "spieler": "",
     "kategorie": "sperre",
@@ -106,176 +169,5 @@
     "beschreibung": "Konflikte, sieglos, Kimmich-Rot: Familienkrise beim FC Bayern – Der Platzverweis von Joshua Kimmich beim Remis in Hamburg wirkt wie die logische Fortschreibung der aktuellen Situation beim FC Bayern. Die Münchner stecken nicht nur sportlich tief in der Krise. Obwohl vor einem Monat noch pure Harmonie herrschte.",
     "quelle": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
     "erfasst_am": "2026-11-28T19:30:58+01:00"
-  },
-  {
-    "verein": "",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "Platzverweis",
-    "beschreibung": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" – Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
-    "erfasst_am": "2026-11-28T18:59:49+01:00"
-  },
-  {
-    "verein": "1. FSV Mainz 05",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Mainz gewinnt Krisenduell gegen Union – Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
-    "erfasst_am": "2026-11-28T18:16:45+01:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Mainz gewinnt Krisenduell gegen Union – Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
-    "erfasst_am": "2026-11-28T18:16:45+01:00"
-  },
-  {
-    "verein": "1. FC Köln",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Entfesselte Kölner feiern Tor-Party gegen Elversberg – Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
-    "erfasst_am": "2026-11-28T18:06:28+01:00"
-  },
-  {
-    "verein": "SV 07 Elversberg",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Entfesselte Kölner feiern Tor-Party gegen Elversberg – Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
-    "erfasst_am": "2026-11-28T18:06:28+01:00"
-  },
-  {
-    "verein": "SV Werder Bremen",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen – Werder Bremen und Borussia Mönchengladbach liefern sich in der Fußball-Bundesliga ein rasantes und hoch emotionales Spiel, in dem die Fohlen eine Zwei-Tore-Führung verspielen.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
-    "erfasst_am": "2026-11-27T23:37:07+01:00"
-  },
-  {
-    "verein": "Borussia Mönchengladbach",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen – Werder Bremen und Borussia Mönchengladbach liefern sich in der Fußball-Bundesliga ein rasantes und hoch emotionales Spiel, in dem die Fohlen eine Zwei-Tore-Führung verspielen.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
-    "erfasst_am": "2026-11-27T23:37:07+01:00"
-  },
-  {
-    "verein": "SV 07 Elversberg",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Freiburg siegt in Elversberg und bleibt oben dran – Der SC Freiburg hat in der Fußball-Bundesliga einen Sieg bei der SV Elversberg eingefahren und ist als Tabellendritter weiter oben mit dabei.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/freiburg-siegt-in-elversberg-und-bleibt-oben-dran,spielbericht-sv-elversberg-sc-freiburg-100.html",
-    "erfasst_am": "2026-11-23T00:00:15+01:00"
-  },
-  {
-    "verein": "SC Freiburg",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Freiburg siegt in Elversberg und bleibt oben dran – Der SC Freiburg hat in der Fußball-Bundesliga einen Sieg bei der SV Elversberg eingefahren und ist als Tabellendritter weiter oben mit dabei.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/freiburg-siegt-in-elversberg-und-bleibt-oben-dran,spielbericht-sv-elversberg-sc-freiburg-100.html",
-    "erfasst_am": "2026-11-23T00:00:15+01:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Leipzigs Offensive rollt auch bei Union Berlin – RB Leipzig macht bei Union Berlin genauso weiter wie vor der Länderspielpause und fährt den nächsten hohen Sieg ein.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/leipzigs-offensive-rollt-auch-bei-union-berlin,spielbericht-union-berlin-rb-leipzig-104.html",
-    "erfasst_am": "2026-11-23T00:00:13+01:00"
-  },
-  {
-    "verein": "RB Leipzig",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Leipzigs Offensive rollt auch bei Union Berlin – RB Leipzig macht bei Union Berlin genauso weiter wie vor der Länderspielpause und fährt den nächsten hohen Sieg ein.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/leipzigs-offensive-rollt-auch-bei-union-berlin,spielbericht-union-berlin-rb-leipzig-104.html",
-    "erfasst_am": "2026-11-23T00:00:13+01:00"
-  },
-  {
-    "verein": "Eintracht Frankfurt",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Atubolu rettet Frankfurt gegen Hoffenheim den Jubiläumssieg – Eine hochklassige erste Halbzeit reichte Eintracht Frankfurt zu einem besonderen Sieg gegen die TSG Hoffenheim. Überragend war SGE-Torwart Noah Atubolu.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/famoser-atubolu-rettet-eintracht-jubilaeumssieg,spielbericht-eintracht-frankfurt-tsg-hoffenheim-106.html",
-    "erfasst_am": "2026-11-23T00:00:12+01:00"
-  },
-  {
-    "verein": "TSG Hoffenheim",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Atubolu rettet Frankfurt gegen Hoffenheim den Jubiläumssieg – Eine hochklassige erste Halbzeit reichte Eintracht Frankfurt zu einem besonderen Sieg gegen die TSG Hoffenheim. Überragend war SGE-Torwart Noah Atubolu.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/famoser-atubolu-rettet-eintracht-jubilaeumssieg,spielbericht-eintracht-frankfurt-tsg-hoffenheim-106.html",
-    "erfasst_am": "2026-11-23T00:00:12+01:00"
-  },
-  {
-    "verein": "FC Schalke 04",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Wie verhext: Schalke trifft auch gegen Stuttgart zu Hause das Tor nicht – Schalke 04 bleibt zu Hause torlos und hat so nach einem eigentlich starken Auftritt gegen den Champions-League-Teilnehmer VfB Stuttgart einen Bundesliga-Negativrekord eingestellt.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/wie-verhext-schalke-trifft-zu-hause-tor-nicht,spielbericht-schalke-04-vfb-stuttgart-100.html",
-    "erfasst_am": "2026-11-23T00:00:11+01:00"
-  },
-  {
-    "verein": "VfB Stuttgart",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Wie verhext: Schalke trifft auch gegen Stuttgart zu Hause das Tor nicht – Schalke 04 bleibt zu Hause torlos und hat so nach einem eigentlich starken Auftritt gegen den Champions-League-Teilnehmer VfB Stuttgart einen Bundesliga-Negativrekord eingestellt.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/wie-verhext-schalke-trifft-zu-hause-tor-nicht,spielbericht-schalke-04-vfb-stuttgart-100.html",
-    "erfasst_am": "2026-11-23T00:00:11+01:00"
-  },
-  {
-    "verein": "FC Augsburg",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "Platzverweis",
-    "beschreibung": "Augsburger Befreiungsschlag verschärft Krise von Mainz 05 – Der FC Augsburg hat in der Bundesliga trotz einer Roten Karte erstmals seit dem 2. Spieltag wieder gewonnen und damit die Krise des 1. FSV Mainz 05 weiter verschärft.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburger-befreiungsschlag-verschaerft-mainzer-krise,spielbericht-fc-augsburg-mainz-05-100.html",
-    "erfasst_am": "2026-11-23T00:00:09+01:00"
-  },
-  {
-    "verein": "1. FC Köln",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "verletzt",
-    "beschreibung": "Bei Remis gegen Köln: Bayerns Kane und Olise verletzt ausgewechselt – Dicke Überraschung am Freitagabend: Mit einer couragierten Leistung hat der 1. FC Köln beim FC Bayern ein Remis erkämpft. Bayerns Starspieler Kane und Olise mussten früh verletzt raus. Den Ballon d'Or-Gewinner traf es schwer.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/koeln-ueberrascht-in-muenchen-kane-und-olise-verletzt-ausgewechselt,spielbericht-bayern-muenchen-koeln-102.html",
-    "erfasst_am": "2026-11-23T00:00:07+01:00"
-  },
-  {
-    "verein": "SV Werder Bremen",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Werder Bremen hämmert den HSV im Nordderby weg – Werder Bremen bleibt die Bundesliga-Überraschung. Mit einem deutlichen Erfolg im Derby gegen den Hamburger SV halten die Grün-Weißen den Anschluss an die Spitzengruppe.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/bremen-haemmert-hsv-im-nordderby-weg,spielbericht-werder-bremen-hamburger-sv-104.html",
-    "erfasst_am": "2026-11-23T00:00:04+01:00"
-  },
-  {
-    "verein": "Hamburger SV",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Werder Bremen hämmert den HSV im Nordderby weg – Werder Bremen bleibt die Bundesliga-Überraschung. Mit einem deutlichen Erfolg im Derby gegen den Hamburger SV halten die Grün-Weißen den Anschluss an die Spitzengruppe.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/bremen-haemmert-hsv-im-nordderby-weg,spielbericht-werder-bremen-hamburger-sv-104.html",
-    "erfasst_am": "2026-11-23T00:00:04+01:00"
   }
 ]
