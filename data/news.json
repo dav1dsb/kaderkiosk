@@ -4,27 +4,36 @@
     "spieler": "",
     "kategorie": "verletzung",
     "status": "verletzt",
-    "beschreibung": "Vincent Kompany provides injury updates on Luis Diaz and Michael Olise – Vincent Kompany has provided updates on Luis Díaz and Michael Olise ahead of Bayern Munich’s DFB-Pokal clash with Hertha Berlin, with Díaz further along in his recovery and Olise still awaiting a final fitness decision.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-diaz-olise-injury-updates/",
-    "erfasst_am": "2026-11-30T11:59:19+00:00"
+    "beschreibung": "Noah Codjo-Evora’s role at Bayern Munich – Noah Codjo-Evora (19) has played a crucial role at Bayern Munich in only his fourth appearance for the senior team. With injuries to Harry Kane, Ismael Saibari and Serge Gnabry,…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/noah-codjo-evoras-role-at-bayern-munich/",
+    "erfasst_am": "2026-12-02T09:21:29+00:00"
   },
   {
-    "verein": "1. FC Union Berlin",
+    "verein": "FC Bayern München",
     "spieler": "",
-    "kategorie": "pressekonferenz",
-    "status": "Trainerwechsel",
-    "beschreibung": "Jess Thorup wird neuer Trainer von Union Berlin – Nach der Trennung von Mauro Lustrinelli hat der 1. FC Union einen neuen Trainer gefunden: Der Däne Jess Thorup übernimmt das Amt und soll die Köpenicker zum Klassenerhalt in der Fußball-Bundesliga führen.",
-    "quelle": "https://www.sportschau.de/regional/rbb/rbb-jess-thorup-wird-neuer-trainer-von-union-berlin-102.html",
-    "erfasst_am": "2026-11-30T11:50:38+01:00"
+    "kategorie": "sperre",
+    "status": "gesperrt",
+    "beschreibung": "Bayern Munich to appeal Joshua Kimmich suspension – Bayern Munich’s Joshua Kimmich will be absent from their Matchday 12 Bundesliga clash against Paderborn on Friday night after being shown a red card in their 0-0 draw against Hamburg…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-munich-to-appeal-joshua-kimmich-suspension/",
+    "erfasst_am": "2026-12-02T09:05:04+00:00"
   },
   {
-    "verein": "1. FC Union Berlin",
+    "verein": "",
     "spieler": "",
-    "kategorie": "pressekonferenz",
-    "status": "Trainerwechsel",
-    "beschreibung": "Official | Jess Thorup appointed new Union Berlin head coach – Former FC Augsburg head coach Jess Thorup has officially taken charge of relegation-threatened Union Berlin.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/jess-thorup-union-berlin-official/",
-    "erfasst_am": "2026-11-30T10:35:22+00:00"
+    "kategorie": "sperre",
+    "status": "gesperrt",
+    "beschreibung": "Bayerns Ersatz-Kapitän Joshua Kimmich für drei Spiele gesperrt – Der FC Bayern muss für drei Bundesliga-Spiele auf Joshua Kimmich verzichten. Das Sportgericht des DFB hat die Sperre im Zuge der Roten Karte gegen den Hamburger SV am Dienstag verkündet.",
+    "quelle": "https://www.sportschau.de/regional/br/br-haareziehen-kimmich-lange-gesperrt-fcb-legt-einspruch-ein-102.html",
+    "erfasst_am": "2026-12-02T09:36:36+01:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "PLAYER RATINGS | Bayern Munich 6-1 Hertha – German giants suffer another injury blow, yet still advance to DFB Pokal quarterfinals – Get German Football News is pleased to supply full player ratings for this evening's highly anticipated DFB Pokal fixture between Bundesliga record champions Bayern Munich and 2. Bundesliga leaders Hertha BSC.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-hertha-pokal-26-ratings/",
+    "erfasst_am": "2026-12-01T21:45:46+00:00"
   },
   {
     "verein": "SV Werder Bremen",
@@ -142,32 +151,5 @@
     "beschreibung": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" – Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
     "erfasst_am": "2026-11-30T00:00:14+01:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "fällt aus",
-    "beschreibung": "Kein Ende der Verletzungen beim FC Bayern: Auch Laimer fällt aus – Die Verletztenliste beim FC Bayern ist ohnehin schon prominent. Nach dem Gastspiel in Hamburg kommt der nächste Nationalspieler dazu: Konrad Laimer.",
-    "quelle": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
-    "erfasst_am": "2026-11-29T15:59:17+01:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "pressekonferenz",
-    "status": "Trainer-News",
-    "beschreibung": "1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli – Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligst trennt sich mit sofortiger Wirkung von seinem Cheftrainer. Einen Nachfolger will der Verein zeitnah präsentieren. Geschäftsführer Heldt muss zum Saisonende gehen.",
-    "quelle": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html",
-    "erfasst_am": "2026-11-29T09:45:47+01:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "Platzverweis",
-    "beschreibung": "Konflikte, sieglos, Kimmich-Rot: Familienkrise beim FC Bayern – Der Platzverweis von Joshua Kimmich beim Remis in Hamburg wirkt wie die logische Fortschreibung der aktuellen Situation beim FC Bayern. Die Münchner stecken nicht nur sportlich tief in der Krise. Obwohl vor einem Monat noch pure Harmonie herrschte.",
-    "quelle": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
-    "erfasst_am": "2026-11-28T19:30:58+01:00"
   }
 ]

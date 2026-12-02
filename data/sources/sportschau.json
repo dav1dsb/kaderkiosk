@@ -1,12 +1,12 @@
 [
   {
-    "verein": "1. FC Union Berlin",
+    "verein": "",
     "spieler": "",
-    "kategorie": "pressekonferenz",
-    "status": "Trainerwechsel",
-    "beschreibung": "Jess Thorup wird neuer Trainer von Union Berlin – Nach der Trennung von Mauro Lustrinelli hat der 1. FC Union einen neuen Trainer gefunden: Der Däne Jess Thorup übernimmt das Amt und soll die Köpenicker zum Klassenerhalt in der Fußball-Bundesliga führen.",
-    "quelle": "https://www.sportschau.de/regional/rbb/rbb-jess-thorup-wird-neuer-trainer-von-union-berlin-102.html",
-    "erfasst_am": "2026-11-30T11:50:38+01:00"
+    "kategorie": "sperre",
+    "status": "gesperrt",
+    "beschreibung": "Bayerns Ersatz-Kapitän Joshua Kimmich für drei Spiele gesperrt – Der FC Bayern muss für drei Bundesliga-Spiele auf Joshua Kimmich verzichten. Das Sportgericht des DFB hat die Sperre im Zuge der Roten Karte gegen den Hamburger SV am Dienstag verkündet.",
+    "quelle": "https://www.sportschau.de/regional/br/br-haareziehen-kimmich-lange-gesperrt-fcb-legt-einspruch-ein-102.html",
+    "erfasst_am": "2026-12-02T09:36:36+01:00"
   },
   {
     "verein": "SV Werder Bremen",
@@ -124,32 +124,5 @@
     "beschreibung": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" – Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
     "erfasst_am": "2026-11-30T00:00:14+01:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "fällt aus",
-    "beschreibung": "Kein Ende der Verletzungen beim FC Bayern: Auch Laimer fällt aus – Die Verletztenliste beim FC Bayern ist ohnehin schon prominent. Nach dem Gastspiel in Hamburg kommt der nächste Nationalspieler dazu: Konrad Laimer.",
-    "quelle": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
-    "erfasst_am": "2026-11-29T15:59:17+01:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "pressekonferenz",
-    "status": "Trainer-News",
-    "beschreibung": "1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli – Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligst trennt sich mit sofortiger Wirkung von seinem Cheftrainer. Einen Nachfolger will der Verein zeitnah präsentieren. Geschäftsführer Heldt muss zum Saisonende gehen.",
-    "quelle": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html",
-    "erfasst_am": "2026-11-29T09:45:47+01:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "Platzverweis",
-    "beschreibung": "Konflikte, sieglos, Kimmich-Rot: Familienkrise beim FC Bayern – Der Platzverweis von Joshua Kimmich beim Remis in Hamburg wirkt wie die logische Fortschreibung der aktuellen Situation beim FC Bayern. Die Münchner stecken nicht nur sportlich tief in der Krise. Obwohl vor einem Monat noch pure Harmonie herrschte.",
-    "quelle": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
-    "erfasst_am": "2026-11-28T19:30:58+01:00"
   }
 ]
