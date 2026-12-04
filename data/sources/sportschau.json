@@ -1,5 +1,23 @@
 [
   {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Ulreich rettet die Bayern gegen starke Paderborner – Bayern München hat einen knappen Heimsieg gegen den SC Paderborn gefeiert. Der Aufsteiger war einem Punkt ganz nah, vergab aber beste Torchancen - und scheiterte vor allem Torwart Sven Ulreich.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
+    "erfasst_am": "2026-12-04T22:48:06+01:00"
+  },
+  {
+    "verein": "SC Paderborn 07",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Ulreich rettet die Bayern gegen starke Paderborner – Bayern München hat einen knappen Heimsieg gegen den SC Paderborn gefeiert. Der Aufsteiger war einem Punkt ganz nah, vergab aber beste Torchancen - und scheiterte vor allem Torwart Sven Ulreich.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
+    "erfasst_am": "2026-12-04T22:48:06+01:00"
+  },
+  {
     "verein": "SV Werder Bremen",
     "spieler": "",
     "kategorie": "ergebnis",
