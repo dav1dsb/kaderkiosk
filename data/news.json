@@ -1,10 +1,19 @@
 [
   {
+    "verein": "SC Freiburg",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "Julian Schuster speaks on IAFB player treatment protocols following two Freiburg incidents – Speaking to Get German Football News and other journalists, SC Freiburg head coach Julian Schuster offered a nuanced assessment of the new injury regulations following two contentious incidents against Hoffenheim.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/freiburg-schuster-iafb-treatment-protocols/",
+    "erfasst_am": "2026-12-06T09:06:24+00:00"
+  },
+  {
     "verein": "Eintracht Frankfurt",
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Friedls Eigentor der Wendepunkt: Frankfurt schlägt Bremen und schleicht sich oben ran – Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
+    "beschreibung": "Frankfurt schlägt Bremen und schleicht sich oben ran – Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
     "erfasst_am": "2026-12-05T20:32:54+01:00"
   },
@@ -13,7 +22,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Friedls Eigentor der Wendepunkt: Frankfurt schlägt Bremen und schleicht sich oben ran – Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
+    "beschreibung": "Frankfurt schlägt Bremen und schleicht sich oben ran – Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
     "erfasst_am": "2026-12-05T20:32:54+01:00"
   },
@@ -22,7 +31,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Bundesliga: Hamburg crasht Thorup-Debüt bei Union Berlin – Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
+    "beschreibung": "Hamburger SV crasht Thorups Debüt bei Union Berlin – Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
     "erfasst_am": "2026-12-05T18:40:04+01:00"
   },
@@ -31,7 +40,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Bundesliga: Hamburg crasht Thorup-Debüt bei Union Berlin – Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
+    "beschreibung": "Hamburger SV crasht Thorups Debüt bei Union Berlin – Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
     "erfasst_am": "2026-12-05T18:40:04+01:00"
   },
@@ -40,7 +49,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Bundesliga: Kölner Patzer verhelfen Augsburg zum Sieg – Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
+    "beschreibung": "Kölner Patzer verhelfen Augsburg zum Sieg – Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
     "erfasst_am": "2026-12-05T18:29:57+01:00"
   },
@@ -49,7 +58,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Bundesliga: Kölner Patzer verhelfen Augsburg zum Sieg – Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
+    "beschreibung": "Kölner Patzer verhelfen Augsburg zum Sieg – Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
     "erfasst_am": "2026-12-05T18:29:57+01:00"
   },
