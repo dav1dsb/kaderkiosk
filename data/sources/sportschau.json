@@ -1,102 +1,12 @@
 [
   {
-    "verein": "SV 07 Elversberg",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr – Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-    "erfasst_am": "2026-12-06T20:56:32+01:00"
-  },
-  {
-    "verein": "VfB Stuttgart",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr – Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-    "erfasst_am": "2026-12-06T20:56:32+01:00"
-  },
-  {
-    "verein": "Eintracht Frankfurt",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Frankfurt schlägt Bremen und schleicht sich oben ran – Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-    "erfasst_am": "2026-12-05T20:32:54+01:00"
-  },
-  {
-    "verein": "SV Werder Bremen",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Frankfurt schlägt Bremen und schleicht sich oben ran – Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-    "erfasst_am": "2026-12-05T20:32:54+01:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Hamburger SV crasht Thorups Debüt bei Union Berlin – Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
-    "erfasst_am": "2026-12-05T18:40:04+01:00"
-  },
-  {
-    "verein": "Hamburger SV",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Hamburger SV crasht Thorups Debüt bei Union Berlin – Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
-    "erfasst_am": "2026-12-05T18:40:04+01:00"
-  },
-  {
-    "verein": "FC Augsburg",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Kölner Patzer verhelfen Augsburg zum Sieg – Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
-    "erfasst_am": "2026-12-05T18:29:57+01:00"
-  },
-  {
-    "verein": "1. FC Köln",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Kölner Patzer verhelfen Augsburg zum Sieg – Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
-    "erfasst_am": "2026-12-05T18:29:57+01:00"
-  },
-  {
-    "verein": "RB Leipzig",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Mainz stoppt Leipzigs Ballermänner – Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
-    "erfasst_am": "2026-12-05T17:29:25+01:00"
-  },
-  {
-    "verein": "1. FSV Mainz 05",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Mainz stoppt Leipzigs Ballermänner – Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
-    "erfasst_am": "2026-12-05T17:29:25+01:00"
-  },
-  {
     "verein": "FC Bayern München",
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
     "beschreibung": "Ulreich rettet die Bayern gegen starke Paderborner – Bayern München hat einen knappen Heimsieg gegen den SC Paderborn gefeiert. Der Aufsteiger war einem Punkt ganz nah, vergab aber beste Torchancen - und scheiterte vor allem Torwart Sven Ulreich.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
-    "erfasst_am": "2026-12-04T22:48:06+01:00"
+    "erfasst_am": "2026-12-07T00:01:03+01:00"
   },
   {
     "verein": "SC Paderborn 07",
@@ -105,123 +15,96 @@
     "status": "Spielbericht",
     "beschreibung": "Ulreich rettet die Bayern gegen starke Paderborner – Bayern München hat einen knappen Heimsieg gegen den SC Paderborn gefeiert. Der Aufsteiger war einem Punkt ganz nah, vergab aber beste Torchancen - und scheiterte vor allem Torwart Sven Ulreich.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
-    "erfasst_am": "2026-12-04T22:48:06+01:00"
-  },
-  {
-    "verein": "SV Werder Bremen",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen – Werder Bremen und Borussia Mönchengladbach liefern sich in der Fußball-Bundesliga ein rasantes und hoch emotionales Spiel, in dem die Fohlen eine Zwei-Tore-Führung verspielen.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
-    "erfasst_am": "2026-11-30T00:00:44+01:00"
-  },
-  {
-    "verein": "Borussia Mönchengladbach",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen – Werder Bremen und Borussia Mönchengladbach liefern sich in der Fußball-Bundesliga ein rasantes und hoch emotionales Spiel, in dem die Fohlen eine Zwei-Tore-Führung verspielen.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
-    "erfasst_am": "2026-11-30T00:00:44+01:00"
-  },
-  {
-    "verein": "1. FSV Mainz 05",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Mainz gewinnt Krisenduell gegen Union – Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
-    "erfasst_am": "2026-11-30T00:00:39+01:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Mainz gewinnt Krisenduell gegen Union – Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
-    "erfasst_am": "2026-11-30T00:00:39+01:00"
-  },
-  {
-    "verein": "SC Freiburg",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Leipzigs Baumgartner schießt Freiburg von der Spitze – Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
-    "erfasst_am": "2026-11-30T00:00:37+01:00"
-  },
-  {
-    "verein": "RB Leipzig",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Leipzigs Baumgartner schießt Freiburg von der Spitze – Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
-    "erfasst_am": "2026-11-30T00:00:37+01:00"
-  },
-  {
-    "verein": "1. FC Köln",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Entfesselte Kölner feiern Tor-Party gegen Elversberg – Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
-    "erfasst_am": "2026-11-30T00:00:28+01:00"
-  },
-  {
-    "verein": "SV 07 Elversberg",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Entfesselte Kölner feiern Tor-Party gegen Elversberg – Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
-    "erfasst_am": "2026-11-30T00:00:28+01:00"
-  },
-  {
-    "verein": "VfB Stuttgart",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Stuttgart und Frankfurt lassen die Muskeln spielen – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
-    "erfasst_am": "2026-11-30T00:00:24+01:00"
+    "erfasst_am": "2026-12-07T00:01:03+01:00"
   },
   {
     "verein": "Eintracht Frankfurt",
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Stuttgart und Frankfurt lassen die Muskeln spielen – Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
-    "erfasst_am": "2026-11-30T00:00:24+01:00"
+    "beschreibung": "Frankfurt schlägt Bremen und schleicht sich oben ran – Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
+    "erfasst_am": "2026-12-07T00:01:02+01:00"
   },
   {
-    "verein": "TSG Hoffenheim",
+    "verein": "SV Werder Bremen",
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – Die TSG 1899 Hoffenheim vergibt in den ersten Minuten gegen den FC Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Krösus der Fußball-Bundesliga.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
-    "erfasst_am": "2026-11-30T00:00:18+01:00"
+    "beschreibung": "Frankfurt schlägt Bremen und schleicht sich oben ran – Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
+    "erfasst_am": "2026-12-07T00:01:02+01:00"
   },
   {
     "verein": "FC Augsburg",
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg – Die TSG 1899 Hoffenheim vergibt in den ersten Minuten gegen den FC Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Krösus der Fußball-Bundesliga.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
-    "erfasst_am": "2026-11-30T00:00:18+01:00"
+    "beschreibung": "Kölner Patzer verhelfen Augsburg zum Sieg – Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
+    "erfasst_am": "2026-12-07T00:01:02+01:00"
   },
   {
-    "verein": "",
+    "verein": "1. FC Köln",
     "spieler": "",
-    "kategorie": "sperre",
-    "status": "Platzverweis",
-    "beschreibung": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" – Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
-    "erfasst_am": "2026-11-30T00:00:14+01:00"
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Kölner Patzer verhelfen Augsburg zum Sieg – Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
+    "erfasst_am": "2026-12-07T00:01:02+01:00"
+  },
+  {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Hamburger SV crasht Thorups Debüt bei Union Berlin – Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
+    "erfasst_am": "2026-12-07T00:01:01+01:00"
+  },
+  {
+    "verein": "Hamburger SV",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Hamburger SV crasht Thorups Debüt bei Union Berlin – Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
+    "erfasst_am": "2026-12-07T00:01:01+01:00"
+  },
+  {
+    "verein": "RB Leipzig",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Mainz stoppt Leipzigs Ballermänner – Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
+    "erfasst_am": "2026-12-07T00:01:01+01:00"
+  },
+  {
+    "verein": "1. FSV Mainz 05",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Mainz stoppt Leipzigs Ballermänner – Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
+    "erfasst_am": "2026-12-07T00:01:01+01:00"
+  },
+  {
+    "verein": "SV 07 Elversberg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr – Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
+    "erfasst_am": "2026-12-07T00:01:00+01:00"
+  },
+  {
+    "verein": "VfB Stuttgart",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr – Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
+    "erfasst_am": "2026-12-07T00:01:00+01:00"
   }
 ]
