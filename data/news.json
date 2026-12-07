@@ -1,5 +1,14 @@
 [
   {
+    "verein": "Borussia Dortmund",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "fällt aus",
+    "beschreibung": "Borussia Dortmund’s Luca Reggiani to be sidelined for up to three months with injury – Borussia Dortmund’s Italian centre-back Luca Reggiani suffered an injury in training this week, Sky Germany reports. The 18-year-old has broken his fifth metatarsal and is expected to be out of…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/borussia-dortmunds-luca-reggiani-to-be-sidelined-for-up-to-three-months-with-injury/",
+    "erfasst_am": "2026-12-07T09:16:15+00:00"
+  },
+  {
     "verein": "FC Bayern München",
     "spieler": "",
     "kategorie": "ergebnis",
@@ -94,7 +103,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr – Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
+    "beschreibung": "Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr – Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
     "erfasst_am": "2026-12-07T00:01:00+01:00"
   },
@@ -103,7 +112,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr – Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
+    "beschreibung": "Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr – Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
     "erfasst_am": "2026-12-07T00:01:00+01:00"
   },
