@@ -1,5 +1,14 @@
 [
   {
+    "verein": "SV Werder Bremen",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "zurück",
+    "beschreibung": "Verletzungspech: Mitchell Weiser fehlt Werder erneut wochenlang – Für den Rest des Jahres fällt der Mittelfeldmann aufgrund von einer muskulären Verletzung aus. Nach einer langen Verletzung hatte er erst im September sein Comeback gefeiert.",
+    "quelle": "https://www.sportschau.de/regional/rb/rb-werder-bremen-muss-erneut-auf-mitchell-weiser-verzichten-102.html",
+    "erfasst_am": "2026-12-08T18:15:10+01:00"
+  },
+  {
     "verein": "FC Bayern München",
     "spieler": "",
     "kategorie": "ergebnis",
