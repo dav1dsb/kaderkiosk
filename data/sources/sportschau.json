@@ -1,5 +1,14 @@
 [
   {
+    "verein": "FC Schalke 04",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "Fußball-Bundesliga: HSV monatelang ohne Verteidiger Warmed Omari – Der 26-Jährige zog sich eine Sprunggelenksverletzung zu und vergrößert die Sorgen von Trainer Merlin Polzin vor der Partie am Freitag gegen Schalke.",
+    "quelle": "https://www.sportschau.de/regional/ndr/omari-schock-beim-hsv-vor-schalke-spiel-verteidiger-fehlt-monatelang,hsv-2522.html",
+    "erfasst_am": "2026-12-09T14:53:50+01:00"
+  },
+  {
     "verein": "SV Werder Bremen",
     "spieler": "",
     "kategorie": "verletzung",
