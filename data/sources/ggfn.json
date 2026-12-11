@@ -1,5 +1,23 @@
 [
   {
+    "verein": "Borussia Dortmund",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "“The lads have extremely weakened immune systems” – Niko Kovac on Borussia Dortmund’s illness crisis – The feel-good feeling after Wednesday’s Champions League win didn’t last long for Borussia Dortmund. Head coach Niko Kovac has stressed that his side are facing further absences due to illness…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/the-lads-have-extremely-weakened-immune-systems-niko-kovac-on-borussia-dortmunds-illness-crisis/",
+    "erfasst_am": "2026-12-10T17:26:34+00:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "sperre",
+    "status": "Platzverweis",
+    "beschreibung": "Bayern Munich lose Joshua Kimmich red card appeal – Bayern Munich have lost their appeal to overturn Joshua Kimmich’s red card, the DFB have announced. The Bayern captain was sent off during the club’s 0-0 draw with Hamburger SV…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-munich-lose-joshua-kimmich-red-card-appeal/",
+    "erfasst_am": "2026-12-10T17:06:28+00:00"
+  },
+  {
     "verein": "VfB Stuttgart",
     "spieler": "",
     "kategorie": "transfer",
