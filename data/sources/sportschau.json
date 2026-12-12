@@ -1,5 +1,23 @@
 [
   {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag – Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg in der Fußball-Bundesliga eingefahren.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/schalke-schiesst-sich-gegen-hsv-frust-von-der-seele,spielbericht-bundesliga-hamburg-schalke-100.html",
+    "erfasst_am": "2026-12-11T23:45:02+01:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "Werder-Profi Deman fällt bis Jahresende aus – Erst kamen die Schmerzen im Fuß, dann noch ein Infekt: Olivier Deman ist schon seit Tagen nicht fit. Vor dem Leverkusen-Spiel fällt Werder nun eine Entscheidung.",
+    "quelle": "https://www.sportschau.de/regional/rb/rb-werder-profi-deman-faellt-bis-jahresende-aus-100.html",
+    "erfasst_am": "2026-12-11T22:03:39+01:00"
+  },
+  {
     "verein": "Borussia Dortmund",
     "spieler": "",
     "kategorie": "verletzung",
