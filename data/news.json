@@ -1,5 +1,95 @@
 [
   {
+    "verein": "VfB Stuttgart",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "Dan-Axel Zagadou puts injury woes behind him with monster Stuttgart comeback performance – Following yet another lengthy injury layoff, Dan-Axel Zagadou rewarded the faith Stuttgart's sporting leadership continued to place in him with an impressive performance against Union Berlin.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/dan-axel-zagadou-stuttgart-union-comeback/",
+    "erfasst_am": "2026-12-12T22:59:13+00:00"
+  },
+  {
+    "verein": "Borussia Mönchengladbach",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Gladbach vergeigt Befreiungsschlag auch gegen Frankfurt – Wieder war Borussia Mönchengladbach nah dran, wieder reichte es nicht zum Sieg: Das Schlusslicht lag gegen Eintracht Frankfurt zweimal vorn, teilte sich aber nur die Punkte.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/gladbach-vergeigt-befreiungsschlag-auch-gegen-frankfurt,spielbericht-gladbach-frankfurt-106.html",
+    "erfasst_am": "2026-12-12T20:23:33+01:00"
+  },
+  {
+    "verein": "Eintracht Frankfurt",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Gladbach vergeigt Befreiungsschlag auch gegen Frankfurt – Wieder war Borussia Mönchengladbach nah dran, wieder reichte es nicht zum Sieg: Das Schlusslicht lag gegen Eintracht Frankfurt zweimal vorn, teilte sich aber nur die Punkte.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/gladbach-vergeigt-befreiungsschlag-auch-gegen-frankfurt,spielbericht-gladbach-frankfurt-106.html",
+    "erfasst_am": "2026-12-12T20:23:33+01:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "FCU-Krise immer schlimmer: VfB Stuttgart kämpft sich gegen 1. FC Union aus der Krise – Der VfB Stuttgart hat sich mit einem knappen Heimsieg gegen den 1. FC Union aus seiner Ergebniskrise befreit. Die Berliner mussten lange in Unterzahl spielen.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
+    "erfasst_am": "2026-12-12T18:57:09+01:00"
+  },
+  {
+    "verein": "SC Paderborn 07",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Traumtor Onyeka: SV Elversberg überrollt den SC Paderborn – Klare Sache im Aufsteiger-Duell der Fußball-Bundesliga: Die SV Elversberg feierte beim SC Paderborn einen deutlichen Auswärtssieg - inklusive Traumtor.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
+    "erfasst_am": "2026-12-12T18:53:47+01:00"
+  },
+  {
+    "verein": "SV 07 Elversberg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Traumtor Onyeka: SV Elversberg überrollt den SC Paderborn – Klare Sache im Aufsteiger-Duell der Fußball-Bundesliga: Die SV Elversberg feierte beim SC Paderborn einen deutlichen Auswärtssieg - inklusive Traumtor.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
+    "erfasst_am": "2026-12-12T18:53:47+01:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Mit Moore und El Mala - 1. FC Köln zu schnell für RB Leipzig – Der 1. FC Köln hat in der Bundesliga einen Sieg gegen RB Leipzig eingefahren - dank Torwart Ron-Robert Zieler und einem exzellenten Konterspiel.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
+    "erfasst_am": "2026-12-12T18:49:18+01:00"
+  },
+  {
+    "verein": "Borussia Dortmund",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung – Der Tabellenführer ist plötzlich auch König des ruhenden Balles: Die Hereingaben von Joey Veerman ebneten Borussia Dortmund den Weg zum Sieg gegen den FC Augsburg.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+    "erfasst_am": "2026-12-12T18:41:35+01:00"
+  },
+  {
+    "verein": "FC Augsburg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung – Der Tabellenführer ist plötzlich auch König des ruhenden Balles: Die Hereingaben von Joey Veerman ebneten Borussia Dortmund den Weg zum Sieg gegen den FC Augsburg.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+    "erfasst_am": "2026-12-12T18:41:35+01:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "pressekonferenz",
+    "status": "Trainer-News",
+    "beschreibung": "Bundesliga: HSV-Trainer Merlin Polzin nach Schalke-Pleite sauer – Nach dem frühen Schalker Doppelschlag geht Hamburgs Coach mit seinen Spielern hart ins Gericht - und kündigt Konsequenzen an.",
+    "quelle": "https://www.sportschau.de/regional/ndr/hsv-trainer-polzin-nach-dem-schalke-debakel-total-inakzeptabel,hsv-2536.html",
+    "erfasst_am": "2026-12-12T11:38:23+01:00"
+  },
+  {
     "verein": "",
     "spieler": "",
     "kategorie": "ergebnis",
@@ -7,42 +97,6 @@
     "beschreibung": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag – Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg in der Fußball-Bundesliga eingefahren.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/schalke-schiesst-sich-gegen-hsv-frust-von-der-seele,spielbericht-bundesliga-hamburg-schalke-100.html",
     "erfasst_am": "2026-12-11T23:45:02+01:00"
-  },
-  {
-    "verein": "",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "verletzt",
-    "beschreibung": "Werder-Profi Deman fällt bis Jahresende aus – Erst kamen die Schmerzen im Fuß, dann noch ein Infekt: Olivier Deman ist schon seit Tagen nicht fit. Vor dem Leverkusen-Spiel fällt Werder nun eine Entscheidung.",
-    "quelle": "https://www.sportschau.de/regional/rb/rb-werder-profi-deman-faellt-bis-jahresende-aus-100.html",
-    "erfasst_am": "2026-12-11T22:03:39+01:00"
-  },
-  {
-    "verein": "Borussia Dortmund",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "verletzt",
-    "beschreibung": "Verletzungen beim BVB - Manes Chance birgt ein Risiko – Der BVB hat personelle Probleme. Filippo Manes überzeugende Leistungen sind daher Gold wert. Aber auch da gibt es ein Problem.",
-    "quelle": "https://www.sportschau.de/regional/wdr/wdr-verletzungen-beim-bvb-manes-chance-birgt-ein-risiko-100.html",
-    "erfasst_am": "2026-12-11T14:22:00+01:00"
-  },
-  {
-    "verein": "Borussia Dortmund",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "verletzt",
-    "beschreibung": "“The lads have extremely weakened immune systems” – Niko Kovac on Borussia Dortmund’s illness crisis – The feel-good feeling after Wednesday’s Champions League win didn’t last long for Borussia Dortmund. Head coach Niko Kovac has stressed that his side are facing further absences due to illness…",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/the-lads-have-extremely-weakened-immune-systems-niko-kovac-on-borussia-dortmunds-illness-crisis/",
-    "erfasst_am": "2026-12-10T17:26:34+00:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "Platzverweis",
-    "beschreibung": "Bayern Munich lose Joshua Kimmich red card appeal – Bayern Munich have lost their appeal to overturn Joshua Kimmich’s red card, the DFB have announced. The Bayern captain was sent off during the club’s 0-0 draw with Hamburger SV…",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-munich-lose-joshua-kimmich-red-card-appeal/",
-    "erfasst_am": "2026-12-10T17:06:28+00:00"
   },
   {
     "verein": "FC Bayern München",
