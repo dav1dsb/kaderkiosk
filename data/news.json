@@ -1,5 +1,23 @@
 [
   {
+    "verein": "VfB Stuttgart",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Interview | VfB Stuttgart CEO Alexander Wehrle talks winter transfers, financial resources & the season so far – In a recent interview with Sport Bild, VfB Stuttgart CEO Alexander Wehrle sat down to discuss an array of topics. From the underwhelming season so far to winter transfer plans,…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/interview-vfb-stuttgart-ceo-alexander-wehrle-talks-winter-transfers-financial-resources-the-season-so-far/",
+    "erfasst_am": "2026-12-16T09:08:08+00:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "fällt aus",
+    "beschreibung": "Bayern Munich in contact with Nicolò Tresoldi’s entourage – With Harry Kane and Ismael Saibari sidelined until March through injury, and Luis Díaz, Serge Gnabry and Michael Olise each returning from recent lengthy injury lay-offs, Bayern Munich have found…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-munich-contact-nicolo-tresoldi-bundesliga-transfers/",
+    "erfasst_am": "2026-12-16T08:17:16+00:00"
+  },
+  {
     "verein": "Borussia Mönchengladbach",
     "spieler": "",
     "kategorie": "ergebnis",
