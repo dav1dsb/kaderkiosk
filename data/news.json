@@ -1,5 +1,14 @@
 [
   {
+    "verein": "Hamburger SV",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "Etwas mehr \"Rambo\" täte dem HSV gut – Das Fehlen des verletzten Kapitäns schmerzt die Hamburger sehr. Am Samstag beim Aufsteiger müssen erneut andere Spieler seine Kämpferrolle einnehmen.",
+    "quelle": "https://www.sportschau.de/regional/ndr/hamburg-in-elversberg-ein-bisschen-mehr-rambo-taete-dem-hsv-gut,hsv-2548.html",
+    "erfasst_am": "2026-12-17T14:50:25+01:00"
+  },
+  {
     "verein": "VfB Stuttgart",
     "spieler": "",
     "kategorie": "transfer",
