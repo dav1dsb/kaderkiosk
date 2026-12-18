@@ -1,5 +1,41 @@
 [
   {
+    "verein": "RB Leipzig",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "RB Leipzig draw hard line on Antonio Nusa transfer amid Arsenal and PSG interest – Reports concerning Antonio Nusa's future gathered further credence on Friday when Kicker confirmed Leipzig's intention to retain the Arsenal and PSG target this winter and pursue a €100m sale next summer.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/antonio-nusa-arsenal-leipzig-nix/",
+    "erfasst_am": "2026-12-18T12:20:35+00:00"
+  },
+  {
+    "verein": "Borussia Dortmund",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Vertrag",
+    "beschreibung": "Official | Borussia Dortmund’s Waldemar Anton extends contract until 2030 – Borussia Dortmund have officially confirmed a contract extension for veteran center back Waldemar Anton.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/waldemar-anton-dortmund-extension/",
+    "erfasst_am": "2026-12-18T10:37:57+00:00"
+  },
+  {
+    "verein": "FC Augsburg",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Augsburg prepare to bid club legend Jeffrey Gouweleeuw farewell after 11 years of service – With Augsburg captain, legend, and record holder Jeffrey Gouweleeuw preparing to play his final match for the club after 11 years, GGFN takes a look back at the Dutchman's remarkable late-career renaissance for his Bundesliga outfit.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/jeffrey-gouweleeuw-augsburg-retirement/",
+    "erfasst_am": "2026-12-18T10:07:16+00:00"
+  },
+  {
+    "verein": "Borussia Dortmund",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Manchester United target Nico Schlotterbeck – Manchester United have set their sights on Borussia Dortmund centre-back Nico Schlotterbeck, according to a report by The Independent. The report claims Dortmund value the 27-year-old at around £60m, a…",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/manchester-united-nico-schlotterbeck-link/",
+    "erfasst_am": "2026-12-18T09:34:37+00:00"
+  },
+  {
     "verein": "Hamburger SV",
     "spieler": "",
     "kategorie": "verletzung",
@@ -7,24 +43,6 @@
     "beschreibung": "Etwas mehr \"Rambo\" täte dem HSV gut – Das Fehlen des verletzten Kapitäns schmerzt die Hamburger sehr. Am Samstag beim Aufsteiger müssen erneut andere Spieler seine Kämpferrolle einnehmen.",
     "quelle": "https://www.sportschau.de/regional/ndr/hamburg-in-elversberg-ein-bisschen-mehr-rambo-taete-dem-hsv-gut,hsv-2548.html",
     "erfasst_am": "2026-12-17T14:50:25+01:00"
-  },
-  {
-    "verein": "VfB Stuttgart",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Interview | VfB Stuttgart CEO Alexander Wehrle talks winter transfers, financial resources & the season so far – In a recent interview with Sport Bild, VfB Stuttgart CEO Alexander Wehrle sat down to discuss an array of topics. From the underwhelming season so far to winter transfer plans,…",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/interview-vfb-stuttgart-ceo-alexander-wehrle-talks-winter-transfers-financial-resources-the-season-so-far/",
-    "erfasst_am": "2026-12-16T09:08:08+00:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "fällt aus",
-    "beschreibung": "Bayern Munich in contact with Nicolò Tresoldi’s entourage – With Harry Kane and Ismael Saibari sidelined until March through injury, and Luis Díaz, Serge Gnabry and Michael Olise each returning from recent lengthy injury lay-offs, Bayern Munich have found…",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-munich-contact-nicolo-tresoldi-bundesliga-transfers/",
-    "erfasst_am": "2026-12-16T08:17:16+00:00"
   },
   {
     "verein": "Borussia Mönchengladbach",
