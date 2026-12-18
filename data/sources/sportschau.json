@@ -1,12 +1,21 @@
 [
   {
-    "verein": "Hamburger SV",
+    "verein": "",
     "spieler": "",
-    "kategorie": "verletzung",
-    "status": "verletzt",
-    "beschreibung": "Etwas mehr \"Rambo\" täte dem HSV gut – Das Fehlen des verletzten Kapitäns schmerzt die Hamburger sehr. Am Samstag beim Aufsteiger müssen erneut andere Spieler seine Kämpferrolle einnehmen.",
-    "quelle": "https://www.sportschau.de/regional/ndr/hamburg-in-elversberg-ein-bisschen-mehr-rambo-taete-dem-hsv-gut,hsv-2548.html",
-    "erfasst_am": "2026-12-17T14:50:25+01:00"
+    "kategorie": "aufstellung",
+    "status": "voraussichtlich",
+    "beschreibung": "Aufstellungen: Bayern gegen Bremen mit Olise und Gnabry – Bayern Münchens Trainer Vincent Kompany musste bei seiner Aufstellung für das Bundesliga-Heimspiel gegen Werder Bremen erneut improvisieren.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
+    "erfasst_am": "2026-12-18T19:33:55+01:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "pressekonferenz",
+    "status": "Trainer-News",
+    "beschreibung": "Leverkusens Trainer-Posse im Jahr 1993 – 1992/93 verpflichtet Bayer Leverkusen vorzeitig Frankfurts Trainer Dragoslav Stepanović. Unter dem scheidenden Coach Reinhard Saftig wirft Leverkusen ausgerechnet Frankfurt im DFB-Pokal-Halbfinale raus - und holt den Pokal schließlich unter Stepanović.",
+    "quelle": "https://www.sportschau.de/fussball/leverkusens-trainer-posse-im-jahr-1993,video-historie-bayer-leverkusen-trainer-posse-stepanovic-saftig-100.html",
+    "erfasst_am": "2026-12-18T17:15:58+01:00"
   },
   {
     "verein": "Borussia Mönchengladbach",
