@@ -1,12 +1,21 @@
 [
   {
-    "verein": "",
+    "verein": "FC Bayern München",
     "spieler": "",
-    "kategorie": "aufstellung",
-    "status": "voraussichtlich",
-    "beschreibung": "Aufstellungen: Bayern gegen Bremen mit Olise und Gnabry – Bayern Münchens Trainer Vincent Kompany musste bei seiner Aufstellung für das Bundesliga-Heimspiel gegen Werder Bremen erneut improvisieren.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
-    "erfasst_am": "2026-12-18T19:33:55+01:00"
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Bayern München findet gegen Werder Bremen zurück in die Spur – Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
+    "erfasst_am": "2026-12-18T22:22:47+01:00"
+  },
+  {
+    "verein": "SV Werder Bremen",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Bayern München findet gegen Werder Bremen zurück in die Spur – Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
+    "erfasst_am": "2026-12-18T22:22:47+01:00"
   },
   {
     "verein": "",
