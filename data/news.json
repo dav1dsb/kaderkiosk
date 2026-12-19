@@ -1,5 +1,77 @@
 [
   {
+    "verein": "1. FSV Mainz 05",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+    "erfasst_am": "2026-12-19T18:42:51+01:00"
+  },
+  {
+    "verein": "1. FC Köln",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+    "erfasst_am": "2026-12-19T18:42:51+01:00"
+  },
+  {
+    "verein": "SV 07 Elversberg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Hamburgs Ersatztorwart Sander Tangvik nervt die SV Elversberg – Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
+    "erfasst_am": "2026-12-19T18:29:30+01:00"
+  },
+  {
+    "verein": "Hamburger SV",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Hamburgs Ersatztorwart Sander Tangvik nervt die SV Elversberg – Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
+    "erfasst_am": "2026-12-19T18:29:30+01:00"
+  },
+  {
+    "verein": "FC Augsburg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Bundesliga: FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
+    "erfasst_am": "2026-12-19T18:19:25+01:00"
+  },
+  {
+    "verein": "SC Paderborn 07",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Bundesliga: FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
+    "erfasst_am": "2026-12-19T18:19:25+01:00"
+  },
+  {
+    "verein": "Bayer 04 Leverkusen",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Bayer Leverkusen setzt Siegesserie fort – Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
+    "erfasst_am": "2026-12-19T17:28:22+01:00"
+  },
+  {
+    "verein": "Eintracht Frankfurt",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Bayer Leverkusen setzt Siegesserie fort – Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
+    "erfasst_am": "2026-12-19T17:28:22+01:00"
+  },
+  {
     "verein": "",
     "spieler": "",
     "kategorie": "pressekonferenz",
