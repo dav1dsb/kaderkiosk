@@ -1,5 +1,23 @@
 [
   {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "pressekonferenz",
+    "status": "Trainer-News",
+    "beschreibung": "Bayerns Trainer Kompany - \"Wir haben in Ruhe gearbeitet\" – Nach dem Befreiungsschlag gegen Werder Bremen äußert sich Bayern-Coach Vincent Kompany zur Partie im Interview.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/spieltag/bayerns-trainer-kompany-wir-haben-totalen-professionalismus-gesehen,interview-bundesliga-kompany-100.html",
+    "erfasst_am": "2026-12-18T23:59:43+01:00"
+  },
+  {
+    "verein": "FC Bayern München",
+    "spieler": "",
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "Bayern-Boss Max Eberl - \"2026 war ein sehr intensives Jahr\" – Der FC Bayern steckt in einer unsicheren Phase, geplagt von Verletzungssorgen. Nach dem letzten Spiel vor der Winterpause äußert sich Max Eberl im Sportschau-Interview zur Situation.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/bayern-boss-max-eberl-eine-sehr-intensive-abschlussphase,video-schalte-max-eberl-bayern-muenchen-100.html",
+    "erfasst_am": "2026-12-18T23:49:13+01:00"
+  },
+  {
     "verein": "FC Bayern München",
     "spieler": "",
     "kategorie": "ergebnis",
