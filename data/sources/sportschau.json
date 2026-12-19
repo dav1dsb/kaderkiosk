@@ -1,5 +1,14 @@
 [
   {
+    "verein": "",
+    "spieler": "",
+    "kategorie": "sperre",
+    "status": "Platzverweis",
+    "beschreibung": "Borussia Dortmund verliert bei RB Leipzig die Nerven – Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+    "erfasst_am": "2026-12-19T21:14:27+01:00"
+  },
+  {
     "verein": "1. FSV Mainz 05",
     "spieler": "",
     "kategorie": "ergebnis",
@@ -22,7 +31,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Hamburgs Ersatztorwart Sander Tangvik nervt die SV Elversberg – Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
+    "beschreibung": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg – Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
     "erfasst_am": "2026-12-19T18:29:30+01:00"
   },
@@ -31,7 +40,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Hamburgs Ersatztorwart Sander Tangvik nervt die SV Elversberg – Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
+    "beschreibung": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg – Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
     "erfasst_am": "2026-12-19T18:29:30+01:00"
   },
@@ -40,7 +49,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Bundesliga: FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
+    "beschreibung": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
     "erfasst_am": "2026-12-19T18:19:25+01:00"
   },
@@ -49,7 +58,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Bundesliga: FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
+    "beschreibung": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
     "erfasst_am": "2026-12-19T18:19:25+01:00"
   },
@@ -58,7 +67,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Bayer Leverkusen setzt Siegesserie fort – Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
+    "beschreibung": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort – Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
     "erfasst_am": "2026-12-19T17:28:22+01:00"
   },
@@ -67,7 +76,7 @@
     "spieler": "",
     "kategorie": "ergebnis",
     "status": "Spielbericht",
-    "beschreibung": "Bayer Leverkusen setzt Siegesserie fort – Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
+    "beschreibung": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort – Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
     "erfasst_am": "2026-12-19T17:28:22+01:00"
   },
