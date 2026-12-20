@@ -1,5 +1,23 @@
 [
   {
+    "verein": "1. FSV Mainz 05",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+    "erfasst_am": "2026-12-20T22:31:21+01:00"
+  },
+  {
+    "verein": "1. FC Köln",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+    "erfasst_am": "2026-12-20T22:31:21+01:00"
+  },
+  {
     "verein": "1. FC Union Berlin",
     "spieler": "",
     "kategorie": "ergebnis",
@@ -25,24 +43,6 @@
     "beschreibung": "Borussia Dortmund verliert bei RB Leipzig die Nerven – Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
     "erfasst_am": "2026-12-19T21:14:27+01:00"
-  },
-  {
-    "verein": "1. FSV Mainz 05",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-    "erfasst_am": "2026-12-19T18:42:51+01:00"
-  },
-  {
-    "verein": "1. FC Köln",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-    "erfasst_am": "2026-12-19T18:42:51+01:00"
   },
   {
     "verein": "SV 07 Elversberg",
@@ -178,15 +178,6 @@
     "beschreibung": "Stuttgart kämpft sich gegen Union Berlin aus der Krise – Der VfB Stuttgart hat sich mit einem knappen Heimsieg gegen den 1. FC Union aus seiner Ergebniskrise befreit. Die Berliner mussten lange in Unterzahl spielen.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
     "erfasst_am": "2026-12-14T00:00:38+01:00"
-  },
-  {
-    "verein": "",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "Platzverweis",
-    "beschreibung": "Stuttgart atmet gegen dezimierte Unioner auf – Der VfB Stuttgart gewinnt das letzte Heimspiel des Jahres mit 2:1 gegen Union Berlin. Die Eisernen spielten nach einer Gelb-Roten Karte ab der 36. Minute in Unterzahl.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/stuttgart-atmet-gegen-dezimierte-unioner-auf,video-bundesliga-vfb-stuttgart-1-fc-union-berlin-zusammenfassung-100.html",
-    "erfasst_am": "2026-12-14T00:00:37+01:00"
   },
   {
     "verein": "SC Paderborn 07",
