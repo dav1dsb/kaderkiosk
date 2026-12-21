@@ -1,48 +1,12 @@
 [
   {
-    "verein": "1. FSV Mainz 05",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-    "erfasst_am": "2026-12-20T22:31:21+01:00"
-  },
-  {
-    "verein": "1. FC Köln",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-    "erfasst_am": "2026-12-20T22:31:21+01:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller – Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
-    "erfasst_am": "2026-12-20T19:50:54+01:00"
-  },
-  {
-    "verein": "TSG Hoffenheim",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller – Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
-    "erfasst_am": "2026-12-20T19:50:54+01:00"
-  },
-  {
     "verein": "",
     "spieler": "",
     "kategorie": "sperre",
     "status": "Platzverweis",
     "beschreibung": "Borussia Dortmund verliert bei RB Leipzig die Nerven – Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-    "erfasst_am": "2026-12-19T21:14:27+01:00"
+    "erfasst_am": "2026-12-21T00:00:53+01:00"
   },
   {
     "verein": "SV 07 Elversberg",
@@ -51,7 +15,7 @@
     "status": "Spielbericht",
     "beschreibung": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg – Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
-    "erfasst_am": "2026-12-19T18:29:30+01:00"
+    "erfasst_am": "2026-12-21T00:00:53+01:00"
   },
   {
     "verein": "Hamburger SV",
@@ -60,25 +24,7 @@
     "status": "Spielbericht",
     "beschreibung": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg – Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
-    "erfasst_am": "2026-12-19T18:29:30+01:00"
-  },
-  {
-    "verein": "FC Augsburg",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
-    "erfasst_am": "2026-12-19T18:19:25+01:00"
-  },
-  {
-    "verein": "SC Paderborn 07",
-    "spieler": "",
-    "kategorie": "ergebnis",
-    "status": "Spielbericht",
-    "beschreibung": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
-    "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
-    "erfasst_am": "2026-12-19T18:19:25+01:00"
+    "erfasst_am": "2026-12-21T00:00:53+01:00"
   },
   {
     "verein": "Bayer 04 Leverkusen",
@@ -87,7 +33,7 @@
     "status": "Spielbericht",
     "beschreibung": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort – Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
-    "erfasst_am": "2026-12-19T17:28:22+01:00"
+    "erfasst_am": "2026-12-21T00:00:49+01:00"
   },
   {
     "verein": "Eintracht Frankfurt",
@@ -96,7 +42,25 @@
     "status": "Spielbericht",
     "beschreibung": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort – Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
-    "erfasst_am": "2026-12-19T17:28:22+01:00"
+    "erfasst_am": "2026-12-21T00:00:49+01:00"
+  },
+  {
+    "verein": "1. FSV Mainz 05",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+    "erfasst_am": "2026-12-21T00:00:35+01:00"
+  },
+  {
+    "verein": "1. FC Köln",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Köln holt nach Rückstand in Mainz noch einen Punkt – Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+    "erfasst_am": "2026-12-21T00:00:35+01:00"
   },
   {
     "verein": "FC Bayern München",
@@ -105,7 +69,7 @@
     "status": "Spielbericht",
     "beschreibung": "Bayern München findet gegen Werder Bremen zurück in die Spur – Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
-    "erfasst_am": "2026-12-18T22:22:47+01:00"
+    "erfasst_am": "2026-12-21T00:00:11+01:00"
   },
   {
     "verein": "SV Werder Bremen",
@@ -114,7 +78,43 @@
     "status": "Spielbericht",
     "beschreibung": "Bayern München findet gegen Werder Bremen zurück in die Spur – Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer.",
     "quelle": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
-    "erfasst_am": "2026-12-18T22:22:47+01:00"
+    "erfasst_am": "2026-12-21T00:00:11+01:00"
+  },
+  {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller – Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
+    "erfasst_am": "2026-12-21T00:00:09+01:00"
+  },
+  {
+    "verein": "TSG Hoffenheim",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller – Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
+    "erfasst_am": "2026-12-21T00:00:09+01:00"
+  },
+  {
+    "verein": "FC Augsburg",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
+    "erfasst_am": "2026-12-21T00:00:05+01:00"
+  },
+  {
+    "verein": "SC Paderborn 07",
+    "spieler": "",
+    "kategorie": "ergebnis",
+    "status": "Spielbericht",
+    "beschreibung": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn – Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
+    "erfasst_am": "2026-12-21T00:00:05+01:00"
   },
   {
     "verein": "Borussia Mönchengladbach",
