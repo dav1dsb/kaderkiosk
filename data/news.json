@@ -2,6 +2,15 @@
   {
     "verein": "",
     "spieler": "",
+    "kategorie": "verletzung",
+    "status": "zurück",
+    "beschreibung": "Die Jungstars, Comebacker und Durchstarter der Bundesliga – Der erste Teil der Saison 2026/27 ist vorbei - und er hat außergewöhnliche Spieler-Geschichten hervorgebracht. Die vielleicht besondersten haben wir in unserer Bildergalerie zusammengetragen.",
+    "quelle": "https://www.sportschau.de/fussball/bundesliga/die-jungstars-comebacker-und-durchstarter-der-bundesliga,besondere-spieler-saison-100.html",
+    "erfasst_am": "2026-12-21T20:21:17+01:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
     "kategorie": "sperre",
     "status": "Platzverweis",
     "beschreibung": "Borussia Dortmund verliert bei RB Leipzig die Nerven – Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
