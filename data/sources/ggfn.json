@@ -1,29 +1,20 @@
 [
   {
-    "verein": "RB Leipzig",
+    "verein": "SV Werder Bremen",
     "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "RB Leipzig draw hard line on Antonio Nusa transfer amid Arsenal and PSG interest – Reports concerning Antonio Nusa's future gathered further credence on Friday when Kicker confirmed Leipzig's intention to retain the Arsenal and PSG target this winter and pursue a €100m sale next summer.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/antonio-nusa-arsenal-leipzig-nix/",
-    "erfasst_am": "2026-12-18T12:20:35+00:00"
+    "kategorie": "verletzung",
+    "status": "verletzt",
+    "beschreibung": "Former Werder Bremen midfielder Niklas Schmidt (28) eager to return to German football – Having endured a year-long injury layoff, former Bremen midfielder and mental health advocate Niklas Schmidt hopes to leave Toulouse this winter and establish himself as a regular in German football again.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/niklas-schmidt-germany-return/",
+    "erfasst_am": "2026-12-22T16:00:46+00:00"
   },
   {
     "verein": "Borussia Dortmund",
     "spieler": "",
-    "kategorie": "transfer",
-    "status": "Vertrag",
-    "beschreibung": "Official | Borussia Dortmund’s Waldemar Anton extends contract until 2030 – Borussia Dortmund have officially confirmed a contract extension for veteran center back Waldemar Anton.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/waldemar-anton-dortmund-extension/",
-    "erfasst_am": "2026-12-18T10:37:57+00:00"
-  },
-  {
-    "verein": "FC Augsburg",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Augsburg prepare to bid club legend Jeffrey Gouweleeuw farewell after 11 years of service – With Augsburg captain, legend, and record holder Jeffrey Gouweleeuw preparing to play his final match for the club after 11 years, GGFN takes a look back at the Dutchman's remarkable late-career renaissance for his Bundesliga outfit.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/jeffrey-gouweleeuw-augsburg-retirement/",
-    "erfasst_am": "2026-12-18T10:07:16+00:00"
+    "kategorie": "sperre",
+    "status": "gesperrt",
+    "beschreibung": "Official | German FA hits Borussia Dortmund’s Waldemar Anton with three-match ban – The DFB has handed Borussia Dortmund defensive linchpin Waldemar Anton a three-match Bundesliga suspension just days after the German international extended his contract with the club.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/waldemar-anton-3-match-suspension/",
+    "erfasst_am": "2026-12-22T15:12:00+00:00"
   }
 ]
