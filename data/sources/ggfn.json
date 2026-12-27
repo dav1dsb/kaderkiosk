@@ -1,5 +1,23 @@
 [
   {
+    "verein": "SV 07 Elversberg",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | SV Elversberg – Our 2026/27 \"Bundesliga January 2027 Transfer Primer\" series here on Get German Football News rolls on with a look at rocking and rolling league newcomers Elversberg.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/elversberg-transfers-2027/",
+    "erfasst_am": "2026-12-27T14:50:51+00:00"
+  },
+  {
+    "verein": "RB Leipzig",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | RB Leipzig – Our comprehensive Get German Football News \"Bundesliga January 2027 Transfer Primer\" series continues with a look at RB Leipzig.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/rb-leipzig-transfers-2027/",
+    "erfasst_am": "2026-12-27T11:26:23+00:00"
+  },
+  {
     "verein": "VfB Stuttgart",
     "spieler": "",
     "kategorie": "transfer",
@@ -61,14 +79,5 @@
     "beschreibung": "Bundesliga January 2027 Transfer Primers | FC Augsburg – Get German Football News is pleased to get our \"Bundesliga January 2027 Transfer Primers Series\" rolling with a look at FC Augsburg.",
     "quelle": "https://www.getfootballnewsgermany.com/2026/augsburg-transfers-2027/",
     "erfasst_am": "2026-12-24T07:53:56+00:00"
-  },
-  {
-    "verein": "SV Werder Bremen",
-    "spieler": "",
-    "kategorie": "verletzung",
-    "status": "verletzt",
-    "beschreibung": "Former Werder Bremen midfielder Niklas Schmidt (28) eager to return to German football – Having endured a year-long injury layoff, former Bremen midfielder and mental health advocate Niklas Schmidt hopes to leave Toulouse this winter and establish himself as a regular in German football again.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/niklas-schmidt-germany-return/",
-    "erfasst_am": "2026-12-22T16:00:46+00:00"
   }
 ]
