@@ -1,5 +1,14 @@
 [
   {
+    "verein": "VfB Stuttgart",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | VfB Stuttgart – Get German Football News' \"Bundesliga January 2027 Transfer Primer\" series continues with a look at VfB Stuttgart.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/stuttgart-transfers-2027/",
+    "erfasst_am": "2026-12-27T08:42:06+00:00"
+  },
+  {
     "verein": "1. FSV Mainz 05",
     "spieler": "",
     "kategorie": "transfer",
@@ -61,14 +70,5 @@
     "beschreibung": "Former Werder Bremen midfielder Niklas Schmidt (28) eager to return to German football – Having endured a year-long injury layoff, former Bremen midfielder and mental health advocate Niklas Schmidt hopes to leave Toulouse this winter and establish himself as a regular in German football again.",
     "quelle": "https://www.getfootballnewsgermany.com/2026/niklas-schmidt-germany-return/",
     "erfasst_am": "2026-12-22T16:00:46+00:00"
-  },
-  {
-    "verein": "Borussia Dortmund",
-    "spieler": "",
-    "kategorie": "sperre",
-    "status": "gesperrt",
-    "beschreibung": "Official | German FA hits Borussia Dortmund’s Waldemar Anton with three-match ban – The DFB has handed Borussia Dortmund defensive linchpin Waldemar Anton a three-match Bundesliga suspension just days after the German international extended his contract with the club.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/waldemar-anton-3-match-suspension/",
-    "erfasst_am": "2026-12-22T15:12:00+00:00"
   }
 ]
