@@ -1,5 +1,23 @@
 [
   {
+    "verein": "Hamburger SV",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | Hamburger SV – Our \"Bundesliga January 2027 Transfer Primers\" series here on Get German Football News continues with a look at Hamburger SV.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/hamburger-sv-transfers-2027/",
+    "erfasst_am": "2026-12-28T14:34:05+00:00"
+  },
+  {
+    "verein": "SV Werder Bremen",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | Werder Bremen – The 10th installment of our 18-part \"Bundesliga January 2027 Transfer Primer\" Series here on Get German Football News takes us to Werder Bremen.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/werder-bremen-2027-transfers/",
+    "erfasst_am": "2026-12-28T11:00:57+00:00"
+  },
+  {
     "verein": "SV 07 Elversberg",
     "spieler": "",
     "kategorie": "transfer",
@@ -43,41 +61,5 @@
     "beschreibung": "Bundesliga January 2027 Transfer Primers | TSG 1899 Hoffenheim – Get German Football News' \"Bundesliga January 2027 Transfer Primer\" series continues with a look at TSG 1899 Hoffenheim.",
     "quelle": "https://www.getfootballnewsgermany.com/2026/hoffenheim-transfers-2027/",
     "erfasst_am": "2026-12-25T17:34:54+00:00"
-  },
-  {
-    "verein": "SC Paderborn 07",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | SC Paderborn 07 – Get German Football News' \"January 2027 Bundesliga Transfer Primer\" series continues with a look at newly promoted outfit SC Paderborn 07.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/paderborn-2027-transfers/",
-    "erfasst_am": "2026-12-25T13:50:56+00:00"
-  },
-  {
-    "verein": "1. FC Union Berlin",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | 1. FC Union Berlin – Get German Football News' \"January 2027 Bundesliga Transfer Primer\" series rolls on with a look at relegation favorites 1. FC Union Berlin.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/union-berlin-2027-transfers/",
-    "erfasst_am": "2026-12-25T09:08:04+00:00"
-  },
-  {
-    "verein": "Borussia Mönchengladbach",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | VfL Borussia Mönchengladbach – Get German Football News' January 2027 Transfer Primer series rolls on with a look at Borussia Mönchengladbach.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/borussia-monchengladbach-transfers-2027/",
-    "erfasst_am": "2026-12-24T12:57:56+00:00"
-  },
-  {
-    "verein": "FC Augsburg",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | FC Augsburg – Get German Football News is pleased to get our \"Bundesliga January 2027 Transfer Primers Series\" rolling with a look at FC Augsburg.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/augsburg-transfers-2027/",
-    "erfasst_am": "2026-12-24T07:53:56+00:00"
   }
 ]
