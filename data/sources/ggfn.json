@@ -1,5 +1,41 @@
 [
   {
+    "verein": "FC Schalke 04",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | FC Schalke 04 – The next installment of our \"Bundesliga January 2027 Transfer Primer\" series takes a look at the prospects of Bundesliga newcomers Schalke 04.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/schalke-04-transfers-2027/",
+    "erfasst_am": "2026-12-29T14:19:12+00:00"
+  },
+  {
+    "verein": "Borussia Dortmund",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Borussia Dortmund set to recoup €25m on Yan Couto’s permanent transfer to Como – Borussia Dortmund stand to receive a total of €25m for Brazilian right-back Yan Couto, whose loan move to Como looks set to become permanent.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/dortmund-couto-como-permanent/",
+    "erfasst_am": "2026-12-29T10:37:18+00:00"
+  },
+  {
+    "verein": "SC Paderborn 07",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Everton have eyes for Paderborn striker Stefano Marino (22) – Gianluca di Marzio reports that Everton are interested in purchasing Paderborn striker Stefano Marino.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/stefano-marino-everton-link/",
+    "erfasst_am": "2026-12-29T09:57:28+00:00"
+  },
+  {
+    "verein": "Eintracht Frankfurt",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | Eintracht Frankfurt – Our \"Bundesliga January 2027 Transfer Primer Series\" on Get German Football News continues with a trip to the RheinMain metropolis to check on Eintracht Frankfurt.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/eintracht-frankfurt-transfers-2027/",
+    "erfasst_am": "2026-12-29T09:37:37+00:00"
+  },
+  {
     "verein": "Hamburger SV",
     "spieler": "",
     "kategorie": "transfer",
@@ -25,41 +61,5 @@
     "beschreibung": "Bundesliga January 2027 Transfer Primers | SV Elversberg – Our 2026/27 \"Bundesliga January 2027 Transfer Primer\" series here on Get German Football News rolls on with a look at rocking and rolling league newcomers Elversberg.",
     "quelle": "https://www.getfootballnewsgermany.com/2026/elversberg-transfers-2027/",
     "erfasst_am": "2026-12-27T14:50:51+00:00"
-  },
-  {
-    "verein": "RB Leipzig",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | RB Leipzig – Our comprehensive Get German Football News \"Bundesliga January 2027 Transfer Primer\" series continues with a look at RB Leipzig.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/rb-leipzig-transfers-2027/",
-    "erfasst_am": "2026-12-27T11:26:23+00:00"
-  },
-  {
-    "verein": "VfB Stuttgart",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | VfB Stuttgart – Get German Football News' \"Bundesliga January 2027 Transfer Primer\" series continues with a look at VfB Stuttgart.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/stuttgart-transfers-2027/",
-    "erfasst_am": "2026-12-27T08:42:06+00:00"
-  },
-  {
-    "verein": "1. FSV Mainz 05",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | FSV Mainz 05 – Our Get German Football News \"Bundesliga January 2027 Transfer Primer\" series continues with a look at FSV Mainz 05.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/mainz-05-2027-transfers/",
-    "erfasst_am": "2026-12-26T11:47:48+00:00"
-  },
-  {
-    "verein": "TSG Hoffenheim",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | TSG 1899 Hoffenheim – Get German Football News' \"Bundesliga January 2027 Transfer Primer\" series continues with a look at TSG 1899 Hoffenheim.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/hoffenheim-transfers-2027/",
-    "erfasst_am": "2026-12-25T17:34:54+00:00"
   }
 ]
