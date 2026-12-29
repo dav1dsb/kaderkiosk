@@ -1,5 +1,14 @@
 [
   {
+    "verein": "Bayer 04 Leverkusen",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | Bayer Leverkusen – The next installment of our \"Bundesliga January 2027 Transfer Primer\" Series here on Get German Football News brings us to current league leaders Bayer Leverkusen.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/bayer-leverkusen-transfers-2027/",
+    "erfasst_am": "2026-12-29T20:19:01+00:00"
+  },
+  {
     "verein": "FC Schalke 04",
     "spieler": "",
     "kategorie": "transfer",
@@ -52,14 +61,5 @@
     "beschreibung": "Bundesliga January 2027 Transfer Primers | Werder Bremen – The 10th installment of our 18-part \"Bundesliga January 2027 Transfer Primer\" Series here on Get German Football News takes us to Werder Bremen.",
     "quelle": "https://www.getfootballnewsgermany.com/2026/werder-bremen-2027-transfers/",
     "erfasst_am": "2026-12-28T11:00:57+00:00"
-  },
-  {
-    "verein": "SV 07 Elversberg",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | SV Elversberg – Our 2026/27 \"Bundesliga January 2027 Transfer Primer\" series here on Get German Football News rolls on with a look at rocking and rolling league newcomers Elversberg.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/elversberg-transfers-2027/",
-    "erfasst_am": "2026-12-27T14:50:51+00:00"
   }
 ]
