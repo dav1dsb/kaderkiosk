@@ -1,5 +1,14 @@
 [
   {
+    "verein": "SV Werder Bremen",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Werder Bremen could recoup €13m on transfer flop Samuel Mbangula – Werder Bremen loanee Samuel Mbangula has expressed his desire to remain at Bologna on a permanent basis.",
+    "quelle": "https://www.getfootballnewsgermany.com/2027/samuel-mbangula-werder-bremen-bologna-loan-permanent/",
+    "erfasst_am": "2027-01-01T19:21:27+00:00"
+  },
+  {
     "verein": "",
     "spieler": "",
     "kategorie": "transfer",
@@ -43,42 +52,6 @@
     "beschreibung": "Bundesliga January 2027 Transfer Primers | Borussia Dortmund – The next installment of our \"Bundesliga January 2027 Transfer Primer\" series here on Get German Football News will tackle the traditionally tough task of examining Borussia Dortmund.",
     "quelle": "https://www.getfootballnewsgermany.com/2026/borussia-dortmund-2027-transfers/",
     "erfasst_am": "2026-12-30T14:47:16+00:00"
-  },
-  {
-    "verein": "1. FC Köln",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | 1. FC Köln – The next installment of our Get German Football News \"Bundesliga January 2027 Transfer Primer\" series takes us to the cathedral city for a look at 1. FC Köln.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/koln-transfers-2027/",
-    "erfasst_am": "2026-12-30T07:09:58+00:00"
-  },
-  {
-    "verein": "Bayer 04 Leverkusen",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | Bayer Leverkusen – The next installment of our \"Bundesliga January 2027 Transfer Primer\" Series here on Get German Football News brings us to current league leaders Bayer Leverkusen.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/bayer-leverkusen-transfers-2027/",
-    "erfasst_am": "2026-12-29T20:19:01+00:00"
-  },
-  {
-    "verein": "FC Schalke 04",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | FC Schalke 04 – The next installment of our \"Bundesliga January 2027 Transfer Primer\" series takes a look at the prospects of Bundesliga newcomers Schalke 04.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/schalke-04-transfers-2027/",
-    "erfasst_am": "2026-12-29T14:19:12+00:00"
-  },
-  {
-    "verein": "Borussia Dortmund",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Borussia Dortmund set to recoup €25m on Yan Couto’s permanent transfer to Como – Borussia Dortmund stand to receive a total of €25m for Brazilian right-back Yan Couto, whose loan move to Como looks set to become permanent.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/dortmund-couto-como-permanent/",
-    "erfasst_am": "2026-12-29T10:37:18+00:00"
   },
   {
     "verein": "1. FC Köln",
