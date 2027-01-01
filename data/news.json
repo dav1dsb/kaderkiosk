@@ -2,6 +2,24 @@
   {
     "verein": "",
     "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | The full 18-club-index – Our full January 2027 Bundesliga Transfer Primer index brings together all 18 installments from this year's Get German Football News series.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/bundesliga-january-2027-transfer-primers-index/",
+    "erfasst_am": "2026-12-31T22:18:43+00:00"
+  },
+  {
+    "verein": "SC Freiburg",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Bundesliga January 2027 Transfer Primers | SC Freiburg – The final installment of our 18-part \"Bundesliga January 2027 Transfer Primer\" series takes us to league sensations SC Freiburg.",
+    "quelle": "https://www.getfootballnewsgermany.com/2026/freiburg-transfers-2027/",
+    "erfasst_am": "2026-12-31T21:57:22+00:00"
+  },
+  {
+    "verein": "",
+    "spieler": "",
     "kategorie": "verletzung",
     "status": "verletzt",
     "beschreibung": "Benedict Hollerbach erleidet zweiten Achillessehnenriss in einem Jahr – Benedict Hollerbach fällt wegen eines Achillessehnenrisses lange aus. Bereits vor elf Monaten hatte sich der Stürmer schwer verletzt.",
@@ -61,24 +79,6 @@
     "beschreibung": "Borussia Dortmund set to recoup €25m on Yan Couto’s permanent transfer to Como – Borussia Dortmund stand to receive a total of €25m for Brazilian right-back Yan Couto, whose loan move to Como looks set to become permanent.",
     "quelle": "https://www.getfootballnewsgermany.com/2026/dortmund-couto-como-permanent/",
     "erfasst_am": "2026-12-29T10:37:18+00:00"
-  },
-  {
-    "verein": "SC Paderborn 07",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Everton have eyes for Paderborn striker Stefano Marino (22) – Gianluca di Marzio reports that Everton are interested in purchasing Paderborn striker Stefano Marino.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/stefano-marino-everton-link/",
-    "erfasst_am": "2026-12-29T09:57:28+00:00"
-  },
-  {
-    "verein": "Eintracht Frankfurt",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | Eintracht Frankfurt – Our \"Bundesliga January 2027 Transfer Primer Series\" on Get German Football News continues with a trip to the RheinMain metropolis to check on Eintracht Frankfurt.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/eintracht-frankfurt-transfers-2027/",
-    "erfasst_am": "2026-12-29T09:37:37+00:00"
   },
   {
     "verein": "1. FC Köln",
