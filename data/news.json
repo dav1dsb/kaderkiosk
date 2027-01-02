@@ -1,5 +1,23 @@
 [
   {
+    "verein": "FC Schalke 04",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Schalke see Kaheim Dixon bid rejected – Schalke are scouring the market for January additions as the 16th-placed club bid to secure their Bundesliga status for 2027/28. Germany’s Kicker cite Serbia’s MozzartSport, reporting the Royal Blues’ interest…",
+    "quelle": "https://www.getfootballnewsgermany.com/2027/schalke-see-kaheim-dixon-bid-rejected/",
+    "erfasst_am": "2027-01-02T16:42:35+00:00"
+  },
+  {
+    "verein": "1. FC Union Berlin",
+    "spieler": "",
+    "kategorie": "transfer",
+    "status": "Gerücht",
+    "beschreibung": "Rijeka interested in bringing Union Berlin transfer bust Marin Ljubicic back to Croatia – Union Berlin striker Marin Ljubicic could be headed back to his native country following a largely unsuccessful stint in German football.",
+    "quelle": "https://www.getfootballnewsgermany.com/2027/marin-ljubicic-rijeka-link/",
+    "erfasst_am": "2027-01-02T11:17:27+00:00"
+  },
+  {
     "verein": "SV Werder Bremen",
     "spieler": "",
     "kategorie": "transfer",
@@ -11,38 +29,11 @@
   {
     "verein": "",
     "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | The full 18-club-index – Our full January 2027 Bundesliga Transfer Primer index brings together all 18 installments from this year's Get German Football News series.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/bundesliga-january-2027-transfer-primers-index/",
-    "erfasst_am": "2026-12-31T22:18:43+00:00"
-  },
-  {
-    "verein": "SC Freiburg",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | SC Freiburg – The final installment of our 18-part \"Bundesliga January 2027 Transfer Primer\" series takes us to league sensations SC Freiburg.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/freiburg-transfers-2027/",
-    "erfasst_am": "2026-12-31T21:57:22+00:00"
-  },
-  {
-    "verein": "",
-    "spieler": "",
     "kategorie": "verletzung",
     "status": "verletzt",
     "beschreibung": "Benedict Hollerbach erleidet zweiten Achillessehnenriss in einem Jahr – Benedict Hollerbach fällt wegen eines Achillessehnenrisses lange aus. Bereits vor elf Monaten hatte sich der Stürmer schwer verletzt.",
     "quelle": "https://www.sportschau.de/regional/swr/swr-benedict-hollerbach-erleidet-zweiten-achillessehnenriss-in-einem-jahr-100.html",
     "erfasst_am": "2026-12-31T14:07:53+01:00"
-  },
-  {
-    "verein": "FC Bayern München",
-    "spieler": "",
-    "kategorie": "transfer",
-    "status": "Gerücht",
-    "beschreibung": "Bundesliga January 2027 Transfer Primers | Bayern Munich – The penultimate entry in our 18-part \"January 2027 Bundesliga Transfer Primer\" series will take on record champions Bayern Munich.",
-    "quelle": "https://www.getfootballnewsgermany.com/2026/bayern-munich-2027-transfers/",
-    "erfasst_am": "2026-12-30T18:36:04+00:00"
   },
   {
     "verein": "1. FC Köln",
